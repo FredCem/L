@@ -13,13 +13,13 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-logo="https://okteve.com/wp-content/uploads/media/1b0a086d8e1dd2ef445f191767613c1c-520x293.jpeg" group-title="Shqipëria",AlbKanale Music TV HD (1080p)
 https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 tvg-id="AlpoTV.al@SD" tvg-logo="https://i.imgur.com/Pr4ixiA.png" group-title="Shqipëria",Alpo TV
+#EXTINF:-1 tvg-id="AlpoTV.al@SD" tvg-logo="https://play-lh.googleusercontent.com/MryI4Fw7YTapkf5zJcSbURg7gXSArz0X5MkydsIe_VgmHMW1jBBjdxqmeidfG6SpYqjK38u0EmULYB8ILtg2g0E=w240-h480-rw" group-title="Shqipëria",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 #EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://i.imgur.com/lpS2PpS.png" group-title="Shqipëria",Bang Bang (576p)
 http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1 tvg-id="CNA.al@SD" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" group-title="Shqipëria",CNA (Albania) (1080p)
 https://live1.mediadesk.al/cnatvlive.m3u8
-#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="Shqipëria",Cufo (576p)
+#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_8t6d35fz8w.png" group-title="Shqipëria",Cufo (576p)
 http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Shqipëria",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
