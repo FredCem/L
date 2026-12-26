@@ -1,7 +1,7 @@
 #EXTM3U8
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Shqipëria" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel tv
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
-#EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Shqipëria",Makkah Live
+#EXTINF:-1 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Shqipëria",Makkah Live
 https://t3.tvmak.com/tv/MEKATV.m3u8?tvS2xkdAcN
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/eman-channel" group-title="Shqipëria" tvg-id="EmanChannel.uk" tvg-logo="https://www.emanchannel.tv/wp-content/themes/eman-channel/img/logo.svg",Eman Channel TV
 https://cd198.anystream.uk:9092/web/emnhdweb/playlist.m3u8
