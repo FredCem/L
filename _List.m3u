@@ -149,13 +149,13 @@ http://live.topestrada.com/live/topestrada/playlist.m3u8
 https://livetv.albswiss.com/Albswiss/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Iliriatv TV" tvg-logo="https://rti.tv/wp-content/uploads/2022/05/Logo-RTI-300x169.png" group-title="Shqipëria",Iliriatv TV
 https://t3.tvmak.com/tv/rtviliria.m3u8?9DNwYOEG86
-#EXTINF:-1 tvg-id="Hi Muzik live" tvg-logo="https://i.imgur.com/MJdY1m3.png" group-title="Shqipëria",Hi Muzik live
+#EXTINF:-1 tvg-id="Hi Muzik live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7NT6XtDPdGSdudlxEEv-Y-npNWCdgSNu7lMYo7tAaOFoZBtGYZCiT3n7j&s=10" group-title="Shqipëria",Hi Muzik live
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="Shqiponja TV " tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/FrameTv_logo_6061ce6c50fb9_thumb.jpg" group-title="Shqipëria",Shqiponja TV
 https://shiko.shqiponja-tv.com:3941/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Zjarr Tv" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/FrameTv_logo_6061ce6c50fb9_thumb.jpg" group-title="Shqipëria",Zjarr Tv
 https://t3.tvmak.com/tv/ZJARRTV.m3u8?tvS2xkdAcN
-#EXTINF:-1 tvg-id="ALBUK TV LIVE" tvg-logo="https://static.wikia.nocookie.net/telelibrary/images/1/12/ALBUK_TV_-_2017_logo.png/revision/latest?cb=20250826212536" group-title="Shqipëria",ALBUK TV LIVE
+#EXTINF:-1 tvg-id="ALBUK TV LIVE" tvg-logo="https://play-lh.googleusercontent.com/Acqquy2LVB70E6y7OzTxD_yZKjrv2-tWZMjM5ECwznqoWii-g5ZozM28h--nmTX5WQiaskuHWBivFlxF0Z6X=w240-h480-rw" group-title="Shqipëria",ALBUK TV LIVE
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Ilirida TV Femije" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/IliridaTvFemije_logo_6274207ea2145_thumb.jpg" group-title="Shqipëria",Ilirida TV Femije
 http://144.76.100.109/femije/tracks-v1a1/mono.m3u8
