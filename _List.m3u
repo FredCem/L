@@ -1,19 +1,19 @@
 #EXTM3U8
 #EXTINF:-0 tvg-id="ISLAM CHANNEL TV" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg" group-title="Islamic TV Channels",ISLAM CHANNEL TV - 1
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
-#EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Islamic TV Channels",Makkah Live
+#EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Shqipëria",Makkah Live
 https://t3.tvmak.com/tv/MEKATV.m3u8?tvS2xkdAcN
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Islamic TV Channels" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Shqipëria" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/eman-channel" group-title="Islamic TV Channels" tvg-id="EmanChannel.uk" tvg-logo="https://www.emanchannel.tv/wp-content/themes/eman-channel/img/logo.svg",Eman Channel
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/eman-channel" group-title="Shqipëria" tvg-id="EmanChannel.uk" tvg-logo="https://www.emanchannel.tv/wp-content/themes/eman-channel/img/logo.svg",Eman Channel
 https://cd198.anystream.uk:9092/web/emnhdweb/playlist.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/huda-tv" group-title="Islamic TV Channels" tvg-id="HudaTV.eg" tvg-logo="https://huda.tv/wp-content/uploads/2021/01/cropped-logo_200.png",Huda TV
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/huda-tv" group-title="Shqipëria" tvg-id="HudaTV.eg" tvg-logo="https://huda.tv/wp-content/uploads/2021/01/cropped-logo_200.png",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/iqraa-tv" group-title="Islamic TV Channels" tvg-id="IqraaArabic.sa" tvg-logo="https://iqraa.com/wp-content/uploads/2024/11/500-Logo-White.png",Iqraa TV
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/iqraa-tv" group-title="Shqipëria" tvg-id="IqraaArabic.sa" tvg-logo="https://iqraa.com/wp-content/uploads/2024/11/500-Logo-White.png",Iqraa TV
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/peace-tv" group-title="Islamic TV Channels" tvg-id="PeaceTVEnglish.ae" tvg-logo="https://nuwubfmrtorg.merlincdn.net/peace-tv/assets/web/general/logo.png",Peace TV
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/peace-tv" group-title="Shqipëria" tvg-id="PeaceTVEnglish.ae" tvg-logo="https://nuwubfmrtorg.merlincdn.net/peace-tv/assets/web/general/logo.png",Peace TV
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Islamic TV Channels" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Shqipëria" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
 https://edge66.magictvbox.com/liveApple/al_majd/tracks-v1a1/mono.m3u8
 #EXTINF:-0 tvg-id="Vizion Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/albania/vizion-plus-al.png" group-title="Shqipëria",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
