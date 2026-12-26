@@ -116,7 +116,7 @@ https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/News_24_%28Albania%29.svg" group-title="Shqipëria",News 24 HD
 https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1108508350
 #EXTINF:-1 tvg-id="ALBTVUSA Live" tvg-logo="https://okteve.com/wp-content/uploads/media/54b7de4048750f1ba408aef3278a35f9-196x126.jpeg" group-title="Shqipëria",ALBTVUSA Live
-https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiI3NWRiZmMzZDhlZjI0ODE0MDg3OGYzMDA1NTBkZjMwZSIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzc5MDA3MzI0LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.PspH_7tmq7kA1peuNRXIQKiurB0x0MLPbtU51fHtRMRTV2waLjA0hgfn8GjRM_IoqGVIEz5hjMvF6ME_26o1SPwnoTSweobKXtSRBI47LHNj2uF6DEjqnpjUJQqMrTRKqRyoCAGpgT_QLRkolAoWQfnIU9FZ3WLER6YtTrUZrfgrgUgr89dNSIj74_ZOwdw_CJj0M2XEb-iDjeDn9ahSYbjxhp4dPth5En2TRjR8EfEC8NiPLfHRcWN2nDuYPOou6HRpmIlELR6Jbtyvo1PPXNMJtHUeIW88Xj037AY1tWNLirydsQDOdSvEXaIqPgCV83nvysJWn4yvdPvPjCeDPA/manifest/stream_te1f971746e95cc61e950d3a41dc5f759_r1650592292.m3u8?llhlsHBs=0.9&CMCD=cid%3D%221778964129354%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ec7b3116-0fd8-42b1-a6b2-f5335f1555cf%22%2Csu
+https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/Et_VLFcMv_BTtKZHEThLIw/1798333640/media_mpegts_0.m3u8?channel_id=52515&source=othersites&device_id=9121269113-2a9178ce5b52765eb416889537efad28&lcp=2&client_id=382251584197608567&play_id=1798247240936175
 #EXTINF:-1 tvg-id="Syri TV" tvg-logo="https://www.syri.net/public/syri/repository/logo.svg" group-title="Shqipëria",Syri TV 2
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="T7 - Drejtpërdrejt" tvg-logo="https://g0eylj1rzj.gjirafa.net/storage/images/channel/desktop/t7.jpg" group-title="Shqipëria",T7 - Drejtpërdrejt
@@ -134,12 +134,12 @@ https://t3.tvmak.com/tv/TVKOPLIKU.m3u8?uhAJVCSlcm
 #EXTINF:-1 tvg-id="BESA TV" tvg-logo="https://g0eylj1rzj.gjirafa.net/media/zztyzt/thumbnails/retina.jpg" group-title="Shqipëria",BESA TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live-n1/ehn-g2o-v7w-nh4/index.m3u8
 #EXTINF:-1 tvg-id="Drita TV HD" tvg-logo="https://i.ytimg.com/vi/CbO3m-b_zC0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB2-EEAQBFzdeINASf06QuL4FXuUw" group-title="Shqipëria",Drita TV HD
-https://dritatv.protokolldns.xyz/dritaweb5587989/tracks-v1a1/mono.m3u8
+https://radiodrita.protokolldns.xyz/radiodrita/index.m3u8
 #EXTINF:-1 tvg-id="AlbDreams TV (720p)" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlbdreamsTv_logo_6025b12f8d21d_thumb.jpg" group-title="Shqipëria",AlbDreams TV (720p)
 https://t3.tvmak.com/tv/Albdreamstv.m3u8?9DNwYOEG86
 #EXTINF:-1 tvg-id="Tv Prizreni" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/TvPrizreni_logo_6472a11e028a7_thumb.jpg" group-title="Shqipëria",Tv Prizreni
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/5m0-cok-g5z-1xi/index.m3u8
-#EXTINF:-1 tvg-id="Ulqini TV" tvg-logo="https://i.imgur.com/hNuWZWe.png" group-title="Shqipëria",Ulqini TV
+#EXTINF:-1 tvg-id="Ulqini TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvf3g38lZcBOTOcpAjFvJaYxOJlQCf4zaI55SuvqRrChOZ2hW5IH4B4c&s=10" group-title="Shqipëria",Ulqini TV
 https://t3.tvmak.com/tv/ULQINITV.m3u8?VASH9QD5Gv
 #EXTINF:-1 tvg-id="Alpo TV" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlpoTv_logo_60229f908d39d_thumb.jpg" group-title="Shqipëria",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/chunklist_w56815498.m3u8
@@ -155,7 +155,7 @@ https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 https://shiko.shqiponja-tv.com:3941/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Zjarr Tv" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/FrameTv_logo_6061ce6c50fb9_thumb.jpg" group-title="Shqipëria",Zjarr Tv
 https://t3.tvmak.com/tv/ZJARRTV.m3u8?tvS2xkdAcN
-#EXTINF:-1 tvg-id="ALBUK TV LIVE" tvg-logo="https://albuk.tv/wp-content/uploads/2022/06/big-logo-albuk-tv-1024x199.jpg" group-title="Shqipëria",ALBUK TV LIVE
+#EXTINF:-1 tvg-id="ALBUK TV LIVE" tvg-logo="https://static.wikia.nocookie.net/telelibrary/images/1/12/ALBUK_TV_-_2017_logo.png/revision/latest?cb=20250826212536" group-title="Shqipëria",ALBUK TV LIVE
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Ilirida TV Femije" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/IliridaTvFemije_logo_6274207ea2145_thumb.jpg" group-title="Shqipëria",Ilirida TV Femije
 http://144.76.100.109/femije/tracks-v1a1/mono.m3u8
