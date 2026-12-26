@@ -83,16 +83,16 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
 #EXTINF:-1 tvg-id="TVArberia3Femije.xk@SD" tvg-logo="https://www.caspianlive.com/logos/TVArberia3Femije_xk.webp" group-title="Shqipëria",TV Arberia 3 Femije (720p)
 https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8
-#EXTINF:-1 tvg-id="TVArberia4Muzike.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Shqipëria",TV Arberia 4 Muzike (720p)
+#EXTINF:-1 tvg-id="TVArberia4Muzike.xk@SD" tvg-logo="https://www.caspianlive.com/logos/TVArberia4Muzike_xk.webp" group-title="Shqipëria",TV Arberia 4 Muzike (720p)
 https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8
-#EXTINF:-1 tvg-id="TVArberiaRetroHits.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Shqipëria",TV Arberia Retro Hits (720p)
+#EXTINF:-1 tvg-id="TVArberiaRetroHits.xk@SD" tvg-logo="https://www.caspianlive.com/logos/TVArberia4Muzike_xk.webp" group-title="Shqipëria",TV Arberia Retro Hits (720p)
 https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8
 #EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-logo="https://livetvcentral.com/imgs/tvs/6593.jpg" group-title="Shqipëria",TV Arta (720p)
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
 #EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-logo="https://www.coolstreaming.us/img/ch/image12960016913.jpg" group-title="Shqipëria",TV Dielli (720p) [Not 24/7]
 http://stream.tvdielli.com:8081/dielli/index.m3u8
-#EXTINF:-1 tvg-id="TVOpoja.xk@SD" tvg-logo="https://i.imgur.com/hxi4Qiq.png" group-title="Shqipëria",TV Opoja (720p) [Not 24/7]
-http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOpoja.xk@SD" tvg-logo="https://opoja.tv/wp-content/uploads/2020/09/LOGO_HEADER.png" group-title="Shqipëria",TV Opoja HD
+https://5a1178b42cc03.streamlock.net/tvopoja/tvopoja/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://www.syri-vision.tv/wp-content/uploads/2021/01/syri_logo_white.png" group-title="Shqipëria",TV Syri (720p)
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
 #EXTINF:-1 tvg-id="T HD" tvg-logo="https://whatsondisneyplus.b-cdn.net/wp-content/uploads/2020/12/star-logo.png" group-title="Shqipëria",T HD
