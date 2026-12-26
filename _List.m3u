@@ -51,12 +51,12 @@ https://stream.syritv.al/live/syritv/playlist.m3u8
 http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_k33b1q9t14.png" group-title="Shqipëria",Tropoja Televizion (1080p)
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TV7Albania.al@SD" tvg-logo="https://tv7.al/wp-content/uploads/2018/02/Logo-83Heigh.png" group-title="Shqipëria",TV 7 Albania
-https://vs.sednastream.com:1936/tv7/tv7/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJohaniter.al@SD" tvg-logo="https://i.imgur.com/Zo9lJgP.png" group-title="Shqipëria",TV Johaniter (720p)
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
 #EXTINF:-1 tvg-id="ZjarrTV.al@SD" tvg-logo="https://zjarr.tv/wp-content/uploads/2025/05/zjarrtvlogo-300x169-2.png" group-title="Shqipëria",Zjarr TV (360p)
 https://zjarr.future.al/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TV7Albania.al@SD" tvg-logo="https://tv7.al/wp-content/uploads/2018/02/Logo-83Heigh.png" group-title="Shqipëria",TV 7 Albania
+https://vs.sednastream.com:1936/tv7/tv7/playlist.m3u8
 #EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_0ry7gdekwk.png" group-title="Shqipëria",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
 #EXTINF:-1 tvg-id="RTK1.xk@SD" tvg-logo="https://www.rtklive.com/sq/images/logo.png" group-title="Shqipëria",RTK 1 (1080p)
@@ -77,7 +77,7 @@ https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8
 https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8
 #EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-logo="https://livetvcentral.com/imgs/tvs/6593.jpg" group-title="Shqipëria",TV Arta (720p)
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
-#EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-logo="https://i.imgur.com/kLl3ar5.png" group-title="Shqipëria",TV Dielli (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-logo="https://www.coolstreaming.us/img/ch/image12960016913.jpg" group-title="Shqipëria",TV Dielli (720p) [Not 24/7]
 http://stream.tvdielli.com:8081/dielli/index.m3u8
 #EXTINF:-1 tvg-id="TVOpoja.xk@SD" tvg-logo="https://i.imgur.com/hxi4Qiq.png" group-title="Shqipëria",TV Opoja (720p) [Not 24/7]
 http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
