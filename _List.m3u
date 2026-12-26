@@ -319,7 +319,7 @@ https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
 https://amc-absolutereality-1-us.plex.wurl.tv/4300.m3u8
 #EXTINF:-1 tvg-id="Rai News 24" tvg-logo="https://livetvcentral.com/imgs/tvs/2278.jpg" group-title="Shqipëria",Rai News 24
 https://streamcdnl6-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8
-#EXTINF:-1 tvg-id="Sharjah TV" tvg-logo="https://maraya.faulio.com/storage/mediagallery/bd/e5/fullhd_e2d4b08eb269edbf134b01459cc79b9802f63b8b.png" group-title="Shqipëria",Sharjah TV
+#EXTINF:-1 tvg-id="Sharjah TV" tvg-logo="https://maraya.faulio.com/storage/mediagallery/bd/e5/fullhd_e2d4b08eb269edbf134b01459cc79b9802f63b8b.png" group-title="Islamic TV Channels",Sharjah TV
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC TV QLD" tvg-logo="https://eja.tv/img/AU.svg" group-title="Shqipëria",ABC TV QLD
 https://c.mjh.nz/abc-qld.m3u8
@@ -333,7 +333,7 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch2/video.m3u8
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="AKC TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPq9IAKaYCAvNxg2AWKukgyAtvBbMa9GVZQ&s" group-title="Shqipëria",AKC TV
 https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
-#EXTINF:-1 tvg-id="Al Sharqiya Min Kabla (1080p)" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="Shqipëria",Al Sharqiya Min Kabla (1080p)
+#EXTINF:-1 tvg-id="Al Sharqiya Min Kabla (1080p)" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="Islamic TV Channels",Al Sharqiya Min Kabla (1080p)
 https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Anime All Day" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" group-title="Shqipëria",Anime All Day
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b7d3249444e05d09cc49/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26a781-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6903cfae-183e-4d3b-a482-b7acf38ce356
@@ -375,7 +375,7 @@ https://livetvde.net/npo1/tracks-v1a1/mono.m3u8?token=75e295830d59af091e6342a3f9
 https://livetvde.net/npo2/index.m3u8?token=c434d7276467d3872496f943a92e8d13bdc769c9-6903545f1091af57b7dc0f9833367522-1753307118-1753296318
 #EXTINF:-1 tvg-id="EMMAN Channel (576p)" tvg-logo="https://cdn1.tvmi.mt/images/tvmi-logo-website.svg" group-title="Shqipëria",EMMAN Channel (576p)
 https://ap02.iqplay.tv:8082/iqb8002/3m9n/playlist.m3u8
-#EXTINF:-1 tvg-id="Makkah TV live stream" tvg-logo="https://thumbor.prod.vidiocdn.com/uN-9YSAGB4t2sj1D0nFEqroQ42o=/640x360/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg" group-title="Shqipëria",Makkah TV live stream
+#EXTINF:-1 tvg-id="Makkah TV live stream" tvg-logo="https://thumbor.prod.vidiocdn.com/uN-9YSAGB4t2sj1D0nFEqroQ42o=/640x360/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg" group-title="Islamic TV Channels",Makkah TV live stream
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 #EXTINF:-1 tvg-id="360 TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Shqipëria",360 TV (720p) [Not 24/7]
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
@@ -523,11 +523,11 @@ https://www.bloomberg.com/media-manifest/streams/eu.m3u8
 https://liveprodeuwest.global.ssl.fastly.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8
 #EXTINF:-1 tvg-id="British TV" tvg-logo="https://images.pluto.tv/channels/5b68a18823ecb93393cba2f1/solidLogoPNG.png" group-title="Shqipëria",British TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5b68a18823ecb93393cba2f1/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="BRT2" tvg-logo="https://livetvcentral.com/imgs/tvs/1090.jpg" group-title="Shqipëria",BRT2
+#EXTINF:-1 tvg-id="BRT2" tvg-logo="https://livetvcentral.com/imgs/tvs/1090.jpg" group-title="Turkish TV",BRT2
 https://sc-kuzeykibrissmarttv.ercdn.net/brt2hd/bant1/chunklist_w809853832.m3u8
-#EXTINF:-1 tvg-id="Burbank Channel (720p)" tvg-logo="https://i.imgur.com/SpkR1Fb.png" group-title="Shqipëria",Burbank Channel (720p)
+#EXTINF:-1 tvg-id="Burbank Channel (720p)" tvg-logo="https://i.imgur.com/SpkR1Fb.png" group-title="Turkish TV",Burbank Channel (720p)
 https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
-#EXTINF:-1 tvg-id="Buzzr" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS" group-title="Shqipëria",Buzzr
+#EXTINF:-1 tvg-id="Buzzr" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS" group-title="Turkish TV",Buzzr
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5812bfbe4ced4f7b601b12e6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="Canal 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJ7oxBFQJMbgsSV0UOtoJ6ZomFFsv90v8OU16Grk44-rJsYsLy7ddavE&usqp=CAE&s" group-title="Shqipëria",Canal 1
 https://59ef525c24caa.streamlock.net/canal1cr/canal1cr/playlist.m3u8
@@ -643,8 +643,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="The Rifleman" tvg-logo="https://i.imgur.com/60YejJs.png" group-title="Shqipëria",The Rifleman
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e825550e758c700077b0aef/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c4cd2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a0e1d4cf-0753-4230-a880-33a0b95d08bf
-#EXTINF:-1 tvg-id="The Ultimate Music Channel (1080p)" tvg-logo="https://i.ytimg.com/vi/nr8mH8PQmt0/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGHIgQyhIMA8=&rs=AOn4CLAXqg6UODpKP2xNj-pbCndyv_qdDQ" group-title="Shqipëria",The Ultimate Music Channel (1080p)
-https://app.viloud.tv/hls/channel/0694b92d093cc2bd5438ff9bbccaf1a2.m3u8
 #EXTINF:-1 tvg-id="The Voice TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png" group-title="Shqipëria",The Voice TV (720p)
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 #EXTINF:-1 tvg-id="The Walking Dead Universe" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_313yxskqbw.png" group-title="Shqipëria",The Walking Dead Universe
@@ -707,7 +705,7 @@ https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
 #EXTINF:-1 tvg-id="Tivi 6 (720p)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tivi6-tr.png" group-title="Shqipëria",Tivi 6 (720p)
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:-1 tvg-id="tiviTÜRK (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/9TDs8q8/IFE6LHH.jpg" group-title="Shqipëria",tiviTÜRK (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="tiviTÜRK (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/9TDs8q8/IFE6LHH.jpg" group-title="Turkish TV",tiviTÜRK (720p) [Not 24/7]
 https://stream.tiviturk.de/live/tiviturk.m3u8
 #EXTINF:-1 tvg-id="TJC" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_3ckxj0am8h.png" group-title="Shqipëria",TJC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
@@ -841,165 +839,165 @@ http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7325/index.m3u8
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7326/index.m3u8
 #EXTINF:-1 tvg-id="NBC Sports Network HD US" tvg-logo="https://images.dwncdn.net/images/t_app-icon-s/p/884f8a6f-6f0f-4670-8755-6c896c02f716/688439888/usa-tv-iptv-player-logo" group-title="Shqipëria",NBC Sports Network HD US
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7327/index.m3u8
-#EXTINF:-1 tvg-id="BRT 1 KIBRIS" tvg-logo="https://icanlive.tv/pictures/brt-1_small.jpg" group-title="Shqipëria",BRT 1 KIBRIS
+#EXTINF:-1 tvg-id="BRT 1 KIBRIS" tvg-logo="https://icanlive.tv/pictures/brt-1_small.jpg" group-title="Turkish TV",BRT 1 KIBRIS
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="BRT 2 KIBRIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/BRT_2_%282014-g%C3%BCn%C3%BCm%C3%BCz%29.png" group-title="Shqipëria",BRT 2 KIBRIS
+#EXTINF:-1 tvg-id="BRT 2 KIBRIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/BRT_2_%282014-g%C3%BCn%C3%BCm%C3%BCz%29.png" group-title="Turkish TV",BRT 2 KIBRIS
 https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Shqipëria",TRT 1
+#EXTINF:-1 tvg-id="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkish TV",TRT 1
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
-#EXTINF:-1 tvg-id="ATV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Shqipëria",ATV
+#EXTINF:-1 tvg-id="ATV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Turkish TV",ATV
 https://trkvz-live.ercdn.net/atvhd/atvhd_480p.m3u8?st=yKDo6gvdht3yU12rg0FeRw&e=1798208954
-#EXTINF:-1 tvg-id="STAR TV" tvg-logo="https://i.ibb.co/hY3Z8zx/star-tv.png" group-title="Shqipëria",STAR TV
+#EXTINF:-1 tvg-id="STAR TV" tvg-logo="https://i.ibb.co/hY3Z8zx/star-tv.png" group-title="Turkish TV",STAR TV
 https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=21f4b6d9b476b29755530d139c563be3&gdpr=1&gdpr_consent=CQe140AQe140AAcABBTRCQFgAAAAAEPgAChQAAAX3ABMNCogjLIgQCBQMIIEACgrCACgQBAAAkDRAQAmDAhyBgAusJkAIAUAAwQAgABBgACAAASABCIAIACAQAgQCBQABgAQBAQAMDAAGACxEAgABAdAxTAggECwASMyqDTAlAASCAlsqEEoGBBXCEIs8AggREwUAAAIABQAAADwWAhJICViQQBcQTQAAEAAAUQIkCKQswBBUGaLQVgScBkaYBg-YJklOgyAJghIyDIhN-Ew8UhRAghyA2KWYA6eIKAEAAAA.YAAACHwAAAAA
-#EXTINF:-1 tvg-id="SHOW TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_03fxansf28.png" group-title="Shqipëria",SHOW TV
+#EXTINF:-1 tvg-id="SHOW TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_03fxansf28.png" group-title="Turkish TV",SHOW TV
 https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=9190to770lrc&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
-#EXTINF:-1 tvg-id="KANAL D" tvg-logo="https://i.ibb.co/hf2mSz5/kanal-d.png" group-title="Shqipëria",KANAL D
+#EXTINF:-1 tvg-id="KANAL D" tvg-logo="https://i.ibb.co/hf2mSz5/kanal-d.png" group-title="Turkish TV",KANAL D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-id="KANAL 7" tvg-logo="https://turkey.mom-rsf.org/uploads/tx_lfrogmom/media/241-101_import.png" group-title="Shqipëria",KANAL 7
+#EXTINF:-1 tvg-id="KANAL 7" tvg-logo="https://turkey.mom-rsf.org/uploads/tx_lfrogmom/media/241-101_import.png" group-title="Turkish TV",KANAL 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-id="NOW TV" tvg-logo="https://play-lh.googleusercontent.com/Q8YuhuioTDBxGuvB8Eg9r8TlsCYh_1qXwzamVgsEy8j40ACZIC65zegv_eu4eiGQ2Q" group-title="Shqipëria",NOW TV
+#EXTINF:-1 tvg-id="NOW TV" tvg-logo="https://play-lh.googleusercontent.com/Q8YuhuioTDBxGuvB8Eg9r8TlsCYh_1qXwzamVgsEy8j40ACZIC65zegv_eu4eiGQ2Q" group-title="Turkish TV",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-id="Dodona TV 1" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/logo.png" group-title="Shqipëria",Dodona TV 1
+#EXTINF:-1 tvg-id="Dodona TV 1" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/logo.png" group-title="Turkish TV",Dodona TV 1
 https://yayin30.haber100.com/live/tvdodona1/playlist.m3u8
-#EXTINF:-1 tvg-id="TEVE 2" tvg-logo="https://livetvcentral.com/imgs/tvs/1608.jpg" group-title="Shqipëria",TEVE 2
+#EXTINF:-1 tvg-id="TEVE 2" tvg-logo="https://livetvcentral.com/imgs/tvs/1608.jpg" group-title="Turkish TV",TEVE 2
 https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
-#EXTINF:-1 tvg-id="TV 8" tvg-logo="https://i.ibb.co/Kr5SFY1/tv8.png" group-title="Shqipëria",TV 8
+#EXTINF:-1 tvg-id="TV 8" tvg-logo="https://i.ibb.co/Kr5SFY1/tv8.png" group-title="Turkish TV",TV 8
 https://tv8-live.daioncdn.net/tv8/tv8.m3u8
-#EXTINF:-1 tvg-id="TV 8.5" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cpw39r93wa.png" group-title="Shqipëria",TV 8.5
+#EXTINF:-1 tvg-id="TV 8.5" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cpw39r93wa.png" group-title="Turkish TV",TV 8.5
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8
-#EXTINF:-1 tvg-id="BEYAZ TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_8m3070h1ga.png" group-title="Shqipëria",BEYAZ TV
+#EXTINF:-1 tvg-id="BEYAZ TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_8m3070h1ga.png" group-title="Turkish TV",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:-1 tvg-id="TRT BELGESEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Shqipëria",TRT BELGESEL
+#EXTINF:-1 tvg-id="TRT BELGESEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkish TV",TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TLC" tvg-logo="https://i.ibb.co/Cm1nYZK/tlc.png" group-title="Shqipëria",TLC
+#EXTINF:-1 tvg-id="TLC" tvg-logo="https://i.ibb.co/Cm1nYZK/tlc.png" group-title="Turkish TV",TLC
 https://dogus-live.daioncdn.net/tlc/tlc.m3u8
-#EXTINF:-1 tvg-id="DMAX TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",DMAX TV
+#EXTINF:-1 tvg-id="DMAX TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",DMAX TV
 https://dogus-live.daioncdn.net/dmax/dmax.m3u8
-#EXTINF:-1 tvg-id="NTV" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" group-title="Shqipëria",NTV
+#EXTINF:-1 tvg-id="NTV" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" group-title="Turkish TV",NTV
 https://dogus-live.daioncdn.net/ntv/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Shqipëria",TRT HABER
+#EXTINF:-1 tvg-id="TRT HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkish TV",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="HABERGLOBAL" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_2npvt5jm58.png" group-title="Shqipëria",HABERGLOBAL
+#EXTINF:-1 tvg-id="HABERGLOBAL" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_2npvt5jm58.png" group-title="Turkish TV",HABERGLOBAL
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-id="HABERTÜRK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk-tr.png" group-title="Shqipëria",HABERTÜRK
+#EXTINF:-1 tvg-id="HABERTÜRK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk-tr.png" group-title="Turkish TV",HABERTÜRK
 https://ciner-live.daioncdn.net/haberturktv/haberturktv_1080p.m3u8
-#EXTINF:-1 tvg-id="TGRT HABER" tvg-logo="https://livetvcentral.com/imgs/tvs/1589.jpg" group-title="Shqipëria",TGRT HABER
+#EXTINF:-1 tvg-id="TGRT HABER" tvg-logo="https://livetvcentral.com/imgs/tvs/1589.jpg" group-title="Turkish TV",TGRT HABER
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-id="A HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Shqipëria",A HABER
+#EXTINF:-1 tvg-id="A HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Turkish TV",A HABER
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
-#EXTINF:-1 tvg-id="AKiT TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_hh61hjzct0.png" group-title="Shqipëria",AKiT TV
+#EXTINF:-1 tvg-id="AKiT TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_hh61hjzct0.png" group-title="Turkish TV",AKiT TV
 https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
-#EXTINF:-1 tvg-id="ÜLKE TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cfhganxah2.png" group-title="Shqipëria",ÜLKE TV
+#EXTINF:-1 tvg-id="ÜLKE TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cfhganxah2.png" group-title="Turkish TV",ÜLKE TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
-#EXTINF:-1 tvg-id="TV100" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",TV100
+#EXTINF:-1 tvg-id="TV100" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TV100
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
-#EXTINF:-1 tvg-id="HALK TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_9tr1v6aj72.png" group-title="Shqipëria",HALK TV
+#EXTINF:-1 tvg-id="HALK TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_9tr1v6aj72.png" group-title="Turkish TV",HALK TV
 https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
-#EXTINF:-1 tvg-id="TELE1" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",TELE1
+#EXTINF:-1 tvg-id="TELE1" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TELE1
 https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8
-#EXTINF:-1 tvg-id="TVNET" tvg-logo="https://i.ibb.co/2jtzN6F/tvnet.png" group-title="Shqipëria",TVNET
+#EXTINF:-1 tvg-id="TVNET" tvg-logo="https://i.ibb.co/2jtzN6F/tvnet.png" group-title="Turkish TV",TVNET
 https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
-#EXTINF:-1 tvg-id="24 TV" tvg-logo="https://imgresize2.yirmidort.tv/resize/350x156/LOGO/KVKK_LOGO.png?v=99" group-title="Shqipëria",24 TV
+#EXTINF:-1 tvg-id="24 TV" tvg-logo="https://imgresize2.yirmidort.tv/resize/350x156/LOGO/KVKK_LOGO.png?v=99" group-title="Turkish TV",24 TV
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="A PARA" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cnc5ax3dxg.png" group-title="Shqipëria",A PARA
+#EXTINF:-1 tvg-id="A PARA" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cnc5ax3dxg.png" group-title="Turkish TV",A PARA
 https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8
-#EXTINF:-1 tvg-id="BENGÜ TÜRK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bengu-turk-tr.png" group-title="Shqipëria",BENGÜ TÜRK
+#EXTINF:-1 tvg-id="BENGÜ TÜRK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bengu-turk-tr.png" group-title="Turkish TV",BENGÜ TÜRK
 https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
-#EXTINF:-1 tvg-id="EKOL TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",EKOL TV
+#EXTINF:-1 tvg-id="EKOL TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",EKOL TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
-#EXTINF:-1 tvg-id="TV5" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",TV5
+#EXTINF:-1 tvg-id="TV5" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TV5
 https://tv5-live.ercdn.net/tv5/tv5.m3u8
-#EXTINF:-1 tvg-id="FLASH HABER" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",FLASH HABER
+#EXTINF:-1 tvg-id="FLASH HABER" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",FLASH HABER
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8?md5=t5xP5xZZnvUXA7cCGfQmHw&expires=1755095283
-#EXTINF:-1 tvg-id="TH TURK HABER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",TH TURK HABER TV
+#EXTINF:-1 tvg-id="TH TURK HABER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TH TURK HABER TV
 https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="HABER 61" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",HABER 61
+#EXTINF:-1 tvg-id="HABER 61" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",HABER 61
 http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="A2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_a97g78rymy.png" group-title="Shqipëria",A2
+#EXTINF:-1 tvg-id="A2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_a97g78rymy.png" group-title="Turkish TV",A2
 http://58.147.140.106:8000/play/a0jj/index.m3u8
-#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_v0cpjh8mn7.png" group-title="Shqipëria",EURO D
+#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_v0cpjh8mn7.png" group-title="Turkish TV",EURO D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:-1 tvg-id="SHOW TÜRK" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_0e2gjctc10.png" group-title="Shqipëria",SHOW TÜRK
+#EXTINF:-1 tvg-id="SHOW TÜRK" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_0e2gjctc10.png" group-title="Turkish TV",SHOW TÜRK
 https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=91916ra3vnup&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
-#EXTINF:-1 tvg-id="SHOW MAX" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_1q8t8xkgt0.png" group-title="Shqipëria",SHOW MAX
+#EXTINF:-1 tvg-id="SHOW MAX" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_1q8t8xkgt0.png" group-title="Turkish TV",SHOW MAX
 https://ciner-live.ercdn.net/showmax/showmax_1080p.m3u8?e=1798291822&st=h6RM9dO77HUooqIvqkAvCQ&tv=1
-#EXTINF:-1 tvg-id="KANAL 7 AVRUPA" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_5k79je3j9j.png" group-title="Shqipëria",KANAL 7 AVRUPA
+#EXTINF:-1 tvg-id="KANAL 7 AVRUPA" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_5k79je3j9j.png" group-title="Turkish TV",KANAL 7 AVRUPA
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_47bhpyyvq0.png" group-title="Shqipëria",TRT 2
+#EXTINF:-1 tvg-id="TRT 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_47bhpyyvq0.png" group-title="Turkish TV",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT TÜRK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Shqipëria",TRT TÜRK
+#EXTINF:-1 tvg-id="TRT TÜRK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Turkish TV",TRT TÜRK
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT AVAZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Shqipëria",TRT AVAZ
+#EXTINF:-1 tvg-id="TRT AVAZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkish TV",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT MÜZiK" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_bb3rkbrt1m.png" group-title="Shqipëria",TRT MÜZiK
+#EXTINF:-1 tvg-id="TRT MÜZiK" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_bb3rkbrt1m.png" group-title="Turkish TV",TRT MÜZiK
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="KRAL POP TV FHD" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" group-title="Shqipëria",KRAL POP TV FHD
+#EXTINF:-1 tvg-id="KRAL POP TV FHD" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" group-title="Turkish TV",KRAL POP TV FHD
 http://dygvideo.dygdigital.com/live/hls/kralpop
-#EXTINF:-1 tvg-id="KRAL POP TV" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" group-title="Shqipëria",KRAL POP TV
+#EXTINF:-1 tvg-id="KRAL POP TV" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" group-title="Turkish TV",KRAL POP TV
 https://dogus-live.daioncdn.net/kralpoptv/kralpoptv_720p.m3u8
-#EXTINF:-1 tvg-id="TATLISES TV" tvg-logo="https://i.ibb.co/yRy9zwt/tatlises-tv.png" group-title="Shqipëria",TATLISES TV
+#EXTINF:-1 tvg-id="TATLISES TV" tvg-logo="https://i.ibb.co/yRy9zwt/tatlises-tv.png" group-title="Turkish TV",TATLISES TV
 https://live.artidijitalmedya.com/artidijital_tatlisestv/tatlisestv/playlist.m3u8
-#EXTINF:-1 tvg-id="DREAM TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/dream-turk-tr.png" group-title="Shqipëria",DREAM TURK
+#EXTINF:-1 tvg-id="DREAM TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/dream-turk-tr.png" group-title="Turkish TV",DREAM TURK
 https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="NR 1 TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/nr1-turk-hd-tr.png" group-title="Shqipëria",NR 1 TURK
+#EXTINF:-1 tvg-id="NR 1 TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/nr1-turk-hd-tr.png" group-title="Turkish TV",NR 1 TURK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8
-#EXTINF:-1 tvg-id="POWER LOVE" tvg-logo="https://cdn.powergroup.com.tr/powerapp/app_icons/3112.png?v=63" group-title="Shqipëria",POWER LOVE
+#EXTINF:-1 tvg-id="POWER LOVE" tvg-logo="https://cdn.powergroup.com.tr/powerapp/app_icons/3112.png?v=63" group-title="Turkish TV",POWER LOVE
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NR 1 DAMAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/nr1-damar-hd-tr.png" group-title="Shqipëria",NR 1 DAMAR
+#EXTINF:-1 tvg-id="NR 1 DAMAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/nr1-damar-hd-tr.png" group-title="Turkish TV",NR 1 DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8?md5=api5VtN5dEXl5cvRHMQBNQ&expires=1696713505
-#EXTINF:-1 tvg-id="NR 1 TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",NR 1 TV
+#EXTINF:-1 tvg-id="NR 1 TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",NR 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
-#EXTINF:-1 tvg-id="POWER TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Shqipëria",POWER TURK
+#EXTINF:-1 tvg-id="POWER TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Turkish TV",POWER TURK
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
-#EXTINF:-1 tvg-id="POWER TURK SLOW" tvg-logo="https://cdn.powergroup.com.tr/powerapp/app_icons/3112.png?v=63" group-title="Shqipëria",POWER TURK SLOW
+#EXTINF:-1 tvg-id="POWER TURK SLOW" tvg-logo="https://cdn.powergroup.com.tr/powerapp/app_icons/3112.png?v=63" group-title="Turkish TV",POWER TURK SLOW
 https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER TV AKUSTiK" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",POWER TV AKUSTiK
+#EXTINF:-1 tvg-id="POWER TV AKUSTiK" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",POWER TV AKUSTiK
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER TURK TAPTAZE" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" group-title="Shqipëria",POWER TURK TAPTAZE
+#EXTINF:-1 tvg-id="POWER TURK TAPTAZE" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" group-title="Turkish TV",POWER TURK TAPTAZE
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER DANCE" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_f26gaye84w.png" group-title="Shqipëria",POWER DANCE
+#EXTINF:-1 tvg-id="POWER DANCE" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_f26gaye84w.png" group-title="Turkish TV",POWER DANCE
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",POWER TV
+#EXTINF:-1 tvg-id="POWER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",POWER TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b1428000_sltur.m3u8
-#EXTINF:-1 tvg-id="SLOW KARADENIZ TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",SLOW KARADENIZ TV
+#EXTINF:-1 tvg-id="SLOW KARADENIZ TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",SLOW KARADENIZ TV
 https://yayin.slowkaradeniztv.com:3390/multi_web/play.m3u8
-#EXTINF:-1 tvg-id="ASPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1372.jpg" group-title="Shqipëria",ASPOR
+#EXTINF:-1 tvg-id="ASPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1372.jpg" group-title="Turkish TV",ASPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="HT SPOR" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Shqipëria",HT SPOR
+#EXTINF:-1 tvg-id="HT SPOR" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Turkish TV",HT SPOR
 https://ciner-live.ercdn.net/htspor/htspor.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1601.jpg" group-title="Shqipëria",TRT SPOR
+#EXTINF:-1 tvg-id="TRT SPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1601.jpg" group-title="Turkish TV",TRT SPOR
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Shqipëria",TRT SPOR YILDIZ
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Turkish TV",TRT SPOR YILDIZ
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="GS TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",GS TV
+#EXTINF:-1 tvg-id="GS TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",GS TV
 https://owifavo5.rocketcdn.com/gstv/gstv.smil/master.m3u8
-#EXTINF:-1 tvg-id="FB TV" tvg-logo="https://i.ibb.co/315SYpK/fb-tv.png" group-title="Shqipëria",FB TV
+#EXTINF:-1 tvg-id="FB TV" tvg-logo="https://i.ibb.co/315SYpK/fb-tv.png" group-title="Turkish TV",FB TV
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SPORTS TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/sports-tv-tr.png" group-title="Shqipëria",SPORTS TV
+#EXTINF:-1 tvg-id="SPORTS TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/sports-tv-tr.png" group-title="Turkish TV",SPORTS TV
 https://live.sportstv.com.tr/hls/low/sportstv_fhd/index.m3u8
-#EXTINF:-1 tvg-id="MELTEM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Logo_of_Meltem_TV.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Shqipëria",MELTEM TV
+#EXTINF:-1 tvg-id="MELTEM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Logo_of_Meltem_TV.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Turkish TV",MELTEM TV
 https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
-#EXTINF:-1 tvg-id="GZT TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_zsxbc96rp8.png" group-title="Shqipëria",GZT TV
+#EXTINF:-1 tvg-id="GZT TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_zsxbc96rp8.png" group-title="Turkish TV",GZT TV
 https://mn-nl.mncdn.com/gzttv/gzttv/playlist.m3u8
-#EXTINF:-1 tvg-id="TYT TÜRK" tvg-logo="https://tytturk.com/uploads/medya/tyt-logo.png" group-title="Shqipëria",TYT TÜRK
+#EXTINF:-1 tvg-id="TYT TÜRK" tvg-logo="https://tytturk.com/uploads/medya/tyt-logo.png" group-title="Turkish TV",TYT TÜRK
 https://cdn-tytturk.yayin.com.tr/tytturk/index.m3u8
-#EXTINF:-1 tvg-id="TGRT EU" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-eu-tr.png" group-title="Shqipëria",TGRT EU
+#EXTINF:-1 tvg-id="TGRT EU" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-eu-tr.png" group-title="Turkish TV",TGRT EU
 https://tgrt-live.ercdn.net/tgrteu/tgrteu.m3u8
-#EXTINF:-1 tvg-id="TGRT BELGESEL" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_pymrrd0dcj.png" group-title="Shqipëria",TGRT BELGESEL
+#EXTINF:-1 tvg-id="TGRT BELGESEL" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_pymrrd0dcj.png" group-title="Turkish TV",TGRT BELGESEL
 https://tgrt-live.ercdn.net/tgrtbelgesel/tgrtbelgesel.m3u8
-#EXTINF:-1 tvg-id="ONS TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",ONS TV
+#EXTINF:-1 tvg-id="ONS TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",ONS TV
 https://cdn-onstv.yayin.com.tr/onstv/index.m3u8
-#EXTINF:-1 tvg-id="CİNE 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Shqipëria",CİNE 1
+#EXTINF:-1 tvg-id="CİNE 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Turkish TV",CİNE 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="CİNE 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Cine5_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" group-title="Shqipëria",CİNE 5
+#EXTINF:-1 tvg-id="CİNE 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Cine5_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" group-title="Turkish TV",CİNE 5
 https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
-#EXTINF:-1 tvg-id="CİNE 6" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",CİNE 6
+#EXTINF:-1 tvg-id="CİNE 6" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",CİNE 6
 https://canli.cine6tv.com.tr:3614/stream/play.m3u8
-#EXTINF:-1 tvg-id="CİNEMAX 6" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",CİNEMAX 6
+#EXTINF:-1 tvg-id="CİNEMAX 6" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",CİNEMAX 6
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/medhigh.m3u8
-#EXTINF:-1 tvg-id="DENiZ POSTASI TV" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Shqipëria",DENiZ POSTASI TV
+#EXTINF:-1 tvg-id="DENiZ POSTASI TV" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Turkish TV",DENiZ POSTASI TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:-1 tvg-id="İSVİÇRE TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",İSVİÇRE TV
+#EXTINF:-1 tvg-id="İSVİÇRE TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",İSVİÇRE TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="DİZİ TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",DİZİ TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
