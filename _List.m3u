@@ -1,10 +1,10 @@
 #EXTM3U8
-#EXTINF:-0 tvg-id="ISLAM CHANNEL TV" tvg-logo="https://thumbnails.simplestreamcdn.com/islamtv/epg/20250720100500-20250720103500-1025.jpg" group-title="Islamic TV Channels",ISLAM CHANNEL TV - 1
+#EXTINF:-0 tvg-id="ISLAM CHANNEL TV" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg" group-title="Islamic TV Channels",ISLAM CHANNEL TV - 1
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
 #EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Islamic TV Channels",Makkah Live
 https://t3.tvmak.com/tv/MEKATV.m3u8?tvS2xkdAcN
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Islamic TV Channels" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel
-https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/eman-channel" group-title="Islamic TV Channels" tvg-id="EmanChannel.uk" tvg-logo="https://www.emanchannel.tv/wp-content/themes/eman-channel/img/logo.svg",Eman Channel
 https://cd198.anystream.uk:9092/web/emnhdweb/playlist.m3u8
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/huda-tv" group-title="Islamic TV Channels" tvg-id="HudaTV.eg" tvg-logo="https://huda.tv/wp-content/uploads/2021/01/cropped-logo_200.png",Huda TV
