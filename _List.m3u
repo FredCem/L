@@ -871,7 +871,7 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-logo="https://i.ibb.co/Cm1nYZK/tlc.png" group-title="Turkish TV",TLC
 https://dogus-live.daioncdn.net/tlc/tlc.m3u8
-#EXTINF:-1 tvg-id="DMAX TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",DMAX TV
+#EXTINF:-1 tvg-id="DMAX TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5f8af546509fd0ea7ff7592106f8a506.webp" group-title="Turkish TV",DMAX TV
 https://dogus-live.daioncdn.net/dmax/dmax.m3u8
 #EXTINF:-1 tvg-id="NTV" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" group-title="Turkish TV",NTV
 https://dogus-live.daioncdn.net/ntv/playlist.m3u8
@@ -903,10 +903,10 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8
 #EXTINF:-1 tvg-id="BENGÜ TÜRK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bengu-turk-tr.png" group-title="Turkish TV",BENGÜ TÜRK
 https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
-#EXTINF:-1 tvg-id="EKOL TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",EKOL TV
-https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
-#EXTINF:-1 tvg-id="TV5" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TV5
-https://tv5-live.ercdn.net/tv5/tv5.m3u8
+#EXTINF:-1 tvg-id="TV5" tvg-logo="https://tv5comtr.teimg.com/tv5-com-tr/uploads/2023/02/logo-sabit.png" group-title="Turkish TV",TV5
+https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
+#EXTINF:-1 tvg-id="EKOL TV" tvg-logo="https://ekoltv.com.tr/assets/img/logo.png?v=1796582679" group-title="Turkish TV",EKOL TV
+https://ekoltv.com.tr/canli/index.m3u8
 #EXTINF:-1 tvg-id="FLASH HABER" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",FLASH HABER
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8?md5=t5xP5xZZnvUXA7cCGfQmHw&expires=1755095283
 #EXTINF:-1 tvg-id="TH TURK HABER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TH TURK HABER TV
