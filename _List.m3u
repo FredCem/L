@@ -1,5 +1,5 @@
 #EXTM3U8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Shqipëria" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/islam-channel" group-title="Shqipëria" tvg-id="IslamChannel.uk" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg",Islam Channel tv
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
 #EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Shqipëria",Makkah Live
 https://t3.tvmak.com/tv/MEKATV.m3u8?tvS2xkdAcN
@@ -41,7 +41,7 @@ http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-logo="https://oranews.tv/images/oranewsone_logo_vitiri.svg" group-title="Shqipëria",Ora News (720p)
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="PanoramaTV.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_mmrhap9pm7.png" group-title="Shqipëria",Panorama TV
+#EXTINF:-1 tvg-id="PanoramaTV.al" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_mmrhap9pm7.png" group-title="Shqipëria",Panorama TV
 https://159.69.221.56/panorama/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ReportTV.al@SD" tvg-logo="https://shqiptarja.com/template/img/logo_festash3.png" group-title="Shqipëria",Report TV (720p)
 https://deb10stream.duckdns.org/hls/stream.m3u8
@@ -115,8 +115,6 @@ https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1108508350
 #EXTINF:-1 tvg-id="ALBTVUSA Live" tvg-logo="https://okteve.com/wp-content/uploads/media/54b7de4048750f1ba408aef3278a35f9-196x126.jpeg" group-title="Shqipëria",ALBTVUSA Live
 https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/Et_VLFcMv_BTtKZHEThLIw/1798333640/media_mpegts_0.m3u8?channel_id=52515&source=othersites&device_id=9121269113-2a9178ce5b52765eb416889537efad28&lcp=2&client_id=382251584197608567&play_id=1798247240936175
-#EXTINF:-1 tvg-id="Syri TV" tvg-logo="https://www.syri.net/public/syri/repository/logo.svg" group-title="Shqipëria",Syri TV 2
-https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="T7 - Drejtpërdrejt" tvg-logo="https://g0eylj1rzj.gjirafa.net/storage/images/channel/desktop/t7.jpg" group-title="Shqipëria",T7 - Drejtpërdrejt
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/rewind-14400.m3u8
 #EXTINF:-1 tvg-id="Korça TV +" tvg-logo="https://sites.google.com/sitesv-images-rt/APXyLQeofyZiH0YkksJv2fW7a86d3qGeMceOo13yCpnSRLx9aHXN9eA7PFiHukEdFEHexN2LSeel8Dp_51e_TFex0p1gTI06xHv9LBylPke0QGshYhZs3OIaIhsF4tSHbEreHZCTuNr5HgxUud78fSnoKwdz4TmQDqetSP3rcMsdqRGJLQ4Y8ZtZLaFuGL2W=w16383" group-title="Shqipëria",Korça TV+
@@ -151,8 +149,8 @@ https://t3.tvmak.com/tv/rtviliria.m3u8?9DNwYOEG86
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="Shqiponja TV " tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/FrameTv_logo_6061ce6c50fb9_thumb.jpg" group-title="Shqipëria",Shqiponja TV
 https://shiko.shqiponja-tv.com:3941/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Zjarr Tv" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/FrameTv_logo_6061ce6c50fb9_thumb.jpg" group-title="Shqipëria",Zjarr Tv
-https://t3.tvmak.com/tv/ZJARRTV.m3u8?tvS2xkdAcN
+#EXTINF:-1 tvg-id="Zjarr Tv" tvg-logo="https://www.caspianlive.com/logos/ZjarrTV_al.webp" group-title="Shqipëria",Zjarr Tv
+https://zjarr.future.al/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="ALBUK TV LIVE" tvg-logo="https://play-lh.googleusercontent.com/Acqquy2LVB70E6y7OzTxD_yZKjrv2-tWZMjM5ECwznqoWii-g5ZozM28h--nmTX5WQiaskuHWBivFlxF0Z6X=w240-h480-rw" group-title="Shqipëria",ALBUK TV LIVE
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Ilirida TV Femije" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/IliridaTvFemije_logo_6274207ea2145_thumb.jpg" group-title="Shqipëria",Ilirida TV Femije
@@ -807,10 +805,6 @@ https://liveingesta118.cdnmedia.tv/trivision36live/smil:dvrlive.smil/playlist.m3
 https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
 #EXTINF:-1 tvg-id="TRK Krug (576p)" tvg-logo="https://i.imgur.com/CCxEt0w.png" group-title="Turkish TV",TRK Krug (576p)
 http://cdn1.live-tv.od.ua:8081/krugod/krugod-abr/krugod/krugod/playlist.m3u8
-#EXTINF:-1 tvg-id="Tropi Q 99.7 FM (1080p)" tvg-logo="https://i.imgur.com/5rPdHhb.png" group-title="Turkish TV",Tropi Q 99.7 FM (1080p)
-https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
-#EXTINF:-1 tvg-id="Tropical Music TV (720p)" tvg-logo="https://i.imgur.com/h48pwLn.png" group-title="Turkish TV",Tropical Music TV (720p)
-http://68.235.37.11:1935/vallenato/vallenato/.m3u8
 #EXTINF:-1 tvg-id="True African (720p)" tvg-logo="https://i.imgur.com/nDi2br7.png" group-title="Turkish TV",True African (720p)
 https://origin3.afxp.telemedia.co.za/PremiumFree/trueafrican/playlist.m3u8
 #EXTINF:-1 tvg-id="True History (720p)" tvg-logo="https://i.imgur.com/1BHDGXx.png" group-title="Turkish TV",True History (720p)
@@ -827,8 +821,8 @@ https://canadaremar2.todostreaming.es/live/argentina-web.m3u8
 https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Sul de Minas (720p)" tvg-logo="https://i.imgur.com/hPh8cxK.png" group-title="Turkish TV",TV Sul de Minas (720p)
 https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8
-#EXTINF:-1 tvg-id="TV Syri Vision" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/SyriVision_logo_5ac43026a3074_thumb.jpg" group-title="Shqipëria",TV Syri Vision
-https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/tracks-v3a1/mono.m3u8
+#EXTINF:-1 tvg-id="TV Syri Vision" tvg-logo="https://www.caspianlive.com/logos/Syri_al.webp" group-title="Shqipëria",TV Syri Vision
+https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5Monde Europe (1080p)" tvg-logo="https://europe.tv5monde.com/sites/tv5_locaux/files/2025-10/LOGO_TV5MONDE_%2B_EUROPE_BLANC2.png" group-title="Turkish TV",TV5Monde Europe (1080p)
 https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
 #EXTINF:-1 tvg-id="TV7 Bekescsaba (360p)" tvg-logo="https://i.imgur.com/CnUhAlK.png" group-title="Turkish TV",TV7 Bekescsaba (360p)
