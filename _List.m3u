@@ -179,7 +179,7 @@ https://t3.tvmak.com/tv/turbochannel.m3u8?Sa5VRmpvYW
 https://rtvislam.protokolldns.xyz/rtvislamweb554jjs/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="RTV Mir TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjM3K1pgXekOuUZl_dpgnFN8pkXHIhKNK_nw&s" group-title="Shqipëria",RTV Mir TV
 https://rtvmir.info/MIR/index.m3u8
-#EXTINF:-1 tvg-id="Rtv Ulpiana" tvg-logo="https://i.imgur.com/F6lE8Kb.jpg" group-title="Shqipëria",Rtv Ulpiana
+#EXTINF:-1 tvg-id="Rtv Ulpiana" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdYRhSQuUK9N408NVYUJtBu9evvMGdqprrA1bhGyJgdFg2RRBNz9VWOzi6&s=10" group-title="Shqipëria",Rtv Ulpiana
 https://ssh101-fl.bozztv.com/ssh101/rtvulpiana/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DTV Kosove" tvg-logo="https://yt3.googleusercontent.com/0GtDwGIM0FIdMJ5ktHUFICzmP6B3WUQmpSf4ljejxwxjdvV2F3POW-oqDatlX3QLjbG3oHTZpA=s900-c-k-c0x00ffffff-no-rj" group-title="Shqipëria",DTV Kosove
 https://t2.tvmak.com/tv/DASMATV.m3u8?9DNwYOEG86
@@ -187,7 +187,7 @@ https://t2.tvmak.com/tv/DASMATV.m3u8?9DNwYOEG86
 http://media.az-mediaserver.com:1935/7064/7064/chunklist_w464537904.m3u8
 #EXTINF:-1 tvg-id="TV Apollon" tvg-logo="https://apollon.tv/wp-content/uploads/2024/10/cropped-ezgif-5-a78e86900b-Photoroom.png" group-title="Shqipëria",TV Apollon
 https://live.apollon.tv/Apollon-Web/video.m3u8?token=tnt9u76reF0d1
-#EXTINF:-1 tvg-id="TV2" tvg-logo="https://korcaplus1.weebly.com/uploads/1/2/3/5/123582483/editor/logo-me-tekst-e-bardhe.png?1734441591" group-title="Shqipëria",TV2
+#EXTINF:-1 tvg-id="TV2" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/TV2_logo_2026.svg/1280px-TV2_logo_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Shqipëria",TV2
 https://t1.tvmak.com/tv/TV2GV.m3u8?tvS2xkdAcN
 #EXTINF:-1 tvg-id="Çiftçi TV" tvg-logo="https://www.ciftcitv.com/assets/images/logo_dark.svg" group-title="Shqipëria",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
