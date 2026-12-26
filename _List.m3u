@@ -839,7 +839,7 @@ http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7325/index.m3u8
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7326/index.m3u8
 #EXTINF:-1 tvg-id="NBC Sports Network HD US" tvg-logo="https://images.dwncdn.net/images/t_app-icon-s/p/884f8a6f-6f0f-4670-8755-6c896c02f716/688439888/usa-tv-iptv-player-logo" group-title="Shqipëria",NBC Sports Network HD US
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/7327/index.m3u8
-#EXTINF:-1 tvg-id="BRT 1 KIBRIS" tvg-logo="https://icanlive.tv/pictures/brt-1_small.jpg" group-title="Turkish TV",BRT 1 KIBRIS
+#EXTINF:-1 tvg-id="BRT 1 KIBRIS" tvg-logo="https://canlitv.com/kanal/logo/11449.jpg" group-title="Turkish TV",BRT 1 KIBRIS
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="BRT 2 KIBRIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/BRT_2_%282014-g%C3%BCn%C3%BCm%C3%BCz%29.png" group-title="Turkish TV",BRT 2 KIBRIS
 https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
