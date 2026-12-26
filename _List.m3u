@@ -12,7 +12,7 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/peace-tv" group-title="Shqipëria" tvg-id="PeaceTVEnglish.ae" tvg-logo="https://nuwubfmrtorg.merlincdn.net/peace-tv/assets/web/general/logo.png",Peace TV
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Shqipëria" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
-https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+https://almagd-me.vodcdn.net/hls/0/stream.m3u8
 #EXTINF:-0 tvg-id="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqipëria",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="Report TV" tvg-logo="https://livetvcentral.com/imgs/tvs/1712.jpg" group-title="Shqipëria",Report TV
@@ -207,10 +207,10 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6305ca798bd95300072d2f93/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84ad40f8-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=266c2f61-4ff7-423e-9af5-2d4f8e57bd34
 #EXTINF:-1 tvg-id="TLC East" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fc94e3220-9a45-42e9-8bdb-01fc43e0f27c%2Fwhite_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png" group-title="Shqipëria",Movies Action Hollywood
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyJr East" tvg-logo="https://www.tvonline123.com/uploads/logos/7940be39d4a3db64.webp" group-title="Shqipëria",DisneyJr East
-http://fl2.moveonjoy.com/DISNEY_JR/index.m3u8
-#EXTINF:-1 tvg-id="Discover Films TV" tvg-logo="https://filma365.cc/uploads/poster/uSiNFpdv2D.jpg" group-title="Shqipëria",Discover Films TV
-https://discoverfilm-discoverfilm-1-nl.samsung.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-id="Acción Mexicana Live" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8b3018c8d528155d9d5dd615797d6ca5.webp" group-title="Shqipëria",Acción Mexicana Live
+https://amg00658-amg00658c104-canelatv-international-7980.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-accionmexicana-canelatvinternational/cb7d3e4f7b706f88c8cc696c85f548f5d1556481573ad2343cab5e9626c51a5383eea2c1e74fed3d5fbd40a33e40340d0136d41cc07c11dfb923f6056b3b5464e4fca27ad9871202a2bf56742cb7710e19f80a0cc0541362d5ec2d0d8716bc6d4a46bb5e200564cdf522d5122fb99c1ad72672debdaa346a2605468f2e05a7ff03f6e0e0584cc66cbfb10248854c14b1d30090cb19b887ca5898519274f71294c6f489820d82879260b456b3325b157a249dd834c6c809e6dbca3c6d98252e1f2c628cdafb01c5fce73d217bdabda58a6bf607cb8d65aa6939bc049742f641e0098f3cd72dca3dcfc1b967542babd45e1b47ea85f2c9933142dcd899cb03025a5ce0ddbc1f1a325807fd6155b5e8d91b94c65abab92d81bb6727f5a1fb4ab692a88ae3bc8c05c96b9a87bcaf344c4a6c1311c67396da3c8b678d23e8f91a2f0a191fed820390cf997f20724383b75bd63812ad94ded08840689c205371c054f477492cc03d6779a50afc993763c066298d2732f65d7ad117a5f67cbbf795b54608b4d8c650f620bae65d9ca554db18563335bafc2850525f3d81be146a1e4d8314b49d9a9b346366cbf8c2f9cc5642771a1f400386e7a73ddbb9c9271919d64064075015049d10d979d563185477297f5347d6cde3dcee0459a2a16117f909d0ac526b1961/149/854x480_2081040/index.m3u8
+#EXTINF:-1 tvg-id="Discover Films TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6d1c8fa76df5b46c9b3ee11eabf98f81.webp" group-title="Shqipëria",Discover Films TV
+https://ep48-czh.filmon.com/live/2951.low.stream/playlist.m3u8?id=0ad5aac39bb13fbed4e9166d114b415b02eb2c3421971d6f6715df4ec08225a7eb925f6397b5c0cdedc8a806ad081f243f80a94c0dfe1ae366d5a2c4b712d5719c1714281d9595d23fc4274f3f9fe6bf53afd06a0d3d30525891b110ecf55c8de49b753c46f73b461f97f68d38e6296396eae44bea479228ec980dd9fe992b5a83cae1910577160044ab6770b5a877aa20d004f2aa1dbbd8
 #EXTINF:-1 tvg-id="Film4 HD (1080p)" tvg-logo="https://www.tvonline123.com/uploads/logos/2349bfaa1dced878.webp" group-title="Shqipëria",Film4 HD (1080p)
 https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
 #EXTINF:-1 tvg-id="Lifetime East" tvg-logo="https://www.tvonline123.com/uploads/logos/787c149665c8668e.webp" group-title="Shqipëria",Lifetime East
