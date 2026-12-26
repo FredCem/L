@@ -1,5 +1,5 @@
 #EXTM3U8
-#EXTINF:-0 tvg-id="ISLAM CHANNEL TV" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg" group-title="Islamic TV Channels",ISLAM CHANNEL TV
+#EXTINF:-0 tvg-id="ISLAM CHANNEL TV" tvg-logo="https://islamchannel.tv/wp-content/uploads/2024/03/logo.svg" group-title="Shqipëria",ISLAM CHANNEL TV
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index_576.m3u8
 #EXTINF:-0 tvg-id="Makkah Live" tvg-logo="https://tvmak.com/img/tv/mekalive.png" group-title="Shqipëria",Makkah Live
 https://t3.tvmak.com/tv/MEKATV.m3u8?tvS2xkdAcN
