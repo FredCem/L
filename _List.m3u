@@ -525,7 +525,7 @@ https://liveprodeuwest.global.ssl.fastly.net/eu1/Channel-EUTVqvs-AWS-ireland-1/S
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5b68a18823ecb93393cba2f1/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="BRT2" tvg-logo="https://livetvcentral.com/imgs/tvs/1090.jpg" group-title="Turkish TV",BRT2
 https://sc-kuzeykibrissmarttv.ercdn.net/brt2hd/bant1/chunklist_w809853832.m3u8
-#EXTINF:-1 tvg-id="Burbank Channel (720p)" tvg-logo="https://i.imgur.com/SpkR1Fb.png" group-title="Turkish TV",Burbank Channel (720p)
+#EXTINF:-1 tvg-id="Burbank Channel (720p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDLVUh-Y8cKmhM9tKg6FVs-lb4t1C3v0SEF0NIz5527Q&s" group-title="Turkish TV",Burbank Channel (720p)
 https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
 #EXTINF:-1 tvg-id="Buzzr" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS" group-title="Turkish TV",Buzzr
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5812bfbe4ced4f7b601b12e6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -907,11 +907,11 @@ https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
 https://radyotelekomtv.com/player/m3u8/d38a38af9446339ff2540c460955f115/d38a38af9446339ff2540c460955f115.m3u8
 #EXTINF:-1 tvg-id="EKOL TV" tvg-logo="https://ekoltv.com.tr/assets/img/logo.png?v=1796582679" group-title="Turkish TV",EKOL TV
 https://ekoltv.com.tr/canli/index.m3u8
-#EXTINF:-1 tvg-id="FLASH HABER" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",FLASH HABER
+#EXTINF:-1 tvg-id="FLASH HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/23/Flash_haber_tv_2025.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Turkish TV",FLASH HABER
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8?md5=t5xP5xZZnvUXA7cCGfQmHw&expires=1755095283
-#EXTINF:-1 tvg-id="TH TURK HABER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",TH TURK HABER TV
+#EXTINF:-1 tvg-id="TH TURK HABER TV" tvg-logo="https://www.turkhabertv.com/wp-content/uploads/2026/10/THLOGOMAIN.webp" group-title="Turkish TV",TH TURK HABER TV
 https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
-#EXTINF:-1 tvg-id="HABER 61" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",HABER 61
+#EXTINF:-1 tvg-id="HABER 61" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nJ4ZxDNmhwWdzP7lnKnOFQYhkukOsZUt6sxyDlZJ1lfA=s900-c-k-c0x00ffffff-no-rj" group-title="Turkish TV",HABER 61
 http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_a97g78rymy.png" group-title="Turkish TV",A2
 http://58.147.140.106:8000/play/a0jj/index.m3u8
@@ -945,21 +945,21 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NR 1 DAMAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/nr1-damar-hd-tr.png" group-title="Turkish TV",NR 1 DAMAR
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8?md5=api5VtN5dEXl5cvRHMQBNQ&expires=1696713505
-#EXTINF:-1 tvg-id="NR 1 TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",NR 1 TV
+#EXTINF:-1 tvg-id="NR 1 TV" tvg-logo="https://pbs.twimg.com/profile_images/1225330672853602307/IhN3v0s7_400x400.jpg" group-title="Turkish TV",NR 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 #EXTINF:-1 tvg-id="POWER TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Turkish TV",POWER TURK
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
 #EXTINF:-1 tvg-id="POWER TURK SLOW" tvg-logo="https://cdn.powergroup.com.tr/powerapp/app_icons/3112.png?v=63" group-title="Turkish TV",POWER TURK SLOW
 https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER TV AKUSTiK" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",POWER TV AKUSTiK
+#EXTINF:-1 tvg-id="POWER TV AKUSTiK" tvg-logo="https://cdn.powergroup.com.tr/image/300x300/powerapp/channels/v3/logo_2542.png?v=4" group-title="Turkish TV",POWER TV AKUSTiK
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="POWER TURK TAPTAZE" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" group-title="Turkish TV",POWER TURK TAPTAZE
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="POWER DANCE" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_f26gaye84w.png" group-title="Turkish TV",POWER DANCE
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="POWER TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",POWER TV
+#EXTINF:-1 tvg-id="POWER TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/PowerTurk_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Turkish TV",POWER TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b1428000_sltur.m3u8
-#EXTINF:-1 tvg-id="SLOW KARADENIZ TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",SLOW KARADENIZ TV
+#EXTINF:-1 tvg-id="SLOW KARADENIZ TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7loddakPaTiz_WpP723uEqFh2e4Iswyou5HiTZpYyMzy9l2i8gaDyA0xR&s=10" group-title="Turkish TV",SLOW KARADENIZ TV
 https://yayin.slowkaradeniztv.com:3390/multi_web/play.m3u8
 #EXTINF:-1 tvg-id="ASPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1372.jpg" group-title="Turkish TV",ASPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
