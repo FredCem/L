@@ -463,7 +463,7 @@ https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/akilli-tv
 #EXTINF:-1 tvg-logo="https://pics.filmaffinity.com/al_final_del_tunel-693476769-large.jpg" group-title="SPANISH",Al Final del Tunel (2016)
 http://dl.movieo.ir/dlha/files/At.the.End.of.the.Tunnel.2016.BluRay.720p.900MB_(wWw.Movieo.IR).mkv
-#EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_q5ppj50thy.png" group-title="Shqipëria",Al Hiwar TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-logo="https://www.alhiwar.tv/wp-content/uploads/2026/11/cropped-OIP-1174480037-B.png" group-title="Shqipëria",Al Hiwar TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Al Jazeera Live" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/330px-Aljazeera_eng.svg.png" group-title="Shqipëria",Al Jazeera Live
 https://live-hls-web-aje-fa.getaj.net/AJE/index.m3u8
@@ -691,7 +691,7 @@ https://archive.org/download/AsMinasDoReiSalomo1950Dubl/As%20Minas%20do%20Rei%20
 https://archive.org/download/AsasDeAguia1957Dubl/Asas%20De%20%C3%81guia%201957%20Dubl.mp4
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7d/Flight_Command_FilmPoster.jpeg" group-title="PORTUGUESE",Asas nas Trevas (1940)
 https://archive.org/download/AsasNasTrevas1940Dubl/Asas%20nas%20Trevas%201940%20Dubl.mp4
-#EXTINF:-1 tvg-id="ASPOR" tvg-logo="https://livetvcentral.com/imgs/tvs/1372.jpg" group-title="Turkish TV",ASPOR
+#EXTINF:-1 tvg-id="ASPOR" tvg-logo="https://iaspr.tmgrup.com.tr/2026/08/30/1788123212528.png?size=75x87" group-title="Turkish TV",ASPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-logo="http://s3.foxIPTV VOD.com/foxIPTV VOD/production/films/111/images/posters/484-film-page-large.jpg" group-title="IPTV VOD",Assassin's Creed (2016) [S-01]
 http://dl.movieo.ir/dlha/files/2016/film/A.s.s.a.s.s.i.n.s.Creed.2016.720p_(wWw.Movieo.IR).mkv.mp4
@@ -1339,9 +1339,9 @@ http://dl.movieo.ir/dlha/files/2017/Bloodrunners.2017.720p.WEB-DL_(wWw.Movieo.IR
 https://archive.org/download/BloodyPitOfHorror/BloodyPitOfHorror.mp4
 #EXTINF:-1 tvg-id="BLOOMBERG HD Turk" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",BLOOMBERG HD Turk
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48877
-#EXTINF:-1 tvg-id="Bloomberg HT" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_m9qnnanmma.png" group-title="Shqipëria",Bloomberg HT
+#EXTINF:-1 tvg-id="Bloomberg HT" tvg-logo="https://www.bloomberght.com/images/common/logo/bht-logo-white.svg" group-title="Shqipëria",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
-#EXTINF:-1 tvg-id="BLOOMBERG HT" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_m9qnnanmma.png" group-title="Shqipëria",BLOOMBERG HT
+#EXTINF:-1 tvg-id="BLOOMBERG HT" tvg-logo="https://www.bloomberght.com/images/common/logo/bht-logo-white.svg" group-title="Shqipëria",BLOOMBERG HT
 https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
 #EXTINF:-1 tvg-id="Bloomberg Quicktake" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_xxr5mshfn1.png" group-title="Shqipëria",Bloomberg Quicktake
 https://www.bloomberg.com/media-manifest/streams/qt.m3u8
@@ -2313,7 +2313,7 @@ https://archive.org/download/ComOsBracosAbertos1938Dubl/Com%20os%20Bra%C3%A7os%2
 https://archive.org/download/Comanche1956FullLengthWesternMovie/Comanche%201956%20Full%20Length%20Western%20Movie.mp4
 #EXTINF:-1 tvg-logo="https://ffilms.org/wp-content/uploads/Action-in-the-North-Atlantic-1943.jpg" group-title="PORTUGUESE",Comboio para o Leste (1943)
 https://archive.org/download/ComboioParaOLeste1943Dubl/Comboio%20Para%20O%20Leste%201943%20Dubl.mp4
-#EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_d4m0ghv9gk.png" group-title="Shqipëria",Comedy Central (United Kingdom) (720p)
+#EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-logo="https://www.comedycentral.co.uk/svg/cc-logo.svg" group-title="Shqipëria",Comedy Central (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 #EXTINF:-1 tvg-id="Comet TV Live" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3942f7ebae1ac5c7921afafa9ee927db.webp" group-title="Shqipëria",Comet TV Live
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
@@ -2973,9 +2973,9 @@ https://dai.google.com/linear/hls/event/xrVrJYTmTfitfXBQfeZByQ/master.m3u8
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 tvg-id="ETV MANiSA" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Shqipëria",ETV MANiSA
 https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_v0cpjh8mn7.png" group-title="Turkish TV",EURO D
+#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://eurod.kanald.com.tr/assets/img/logo.v5.png" group-title="Turkish TV",EURO D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_v0cpjh8mn7.png" group-title="Shqipëria",EURO D
+#EXTINF:-1 tvg-id="EURO D" tvg-logo="https://eurod.kanald.com.tr/assets/img/logo.v5.png" group-title="Shqipëria",EURO D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
 #EXTINF:-1 tvg-id="EURO KANAL D HD" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",EURO KANAL D HD
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48856
@@ -2983,7 +2983,7 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48856
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48857
 #EXTINF:-1 tvg-id="Euro Star" tvg-logo="https://www.eurostartv.com.tr/img/logo.png" group-title="Shqipëria",Euro Star
 https://parsa-tv.ya267961.workers.dev/Euro-Star
-#EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_9q40pn01qz.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Shqipëria",Eurochannel
+#EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://www.eurochannel.com/assets/img/logo-dark.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Shqipëria",Eurochannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.186.240.164:9000/stream/54/index.m3u8
 #EXTINF:-1 tvg-id="Euronews Albania Ⓨ" tvg-logo="https://i.imgur.com/Skf6vdi.png" group-title="Shqipëria",Euronews Albania Ⓨ
@@ -2994,7 +2994,7 @@ http://62.131.195.211:8086/8.ts
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Shqipëria",Eurosport 2 UK (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="EUROSTAR" tvg-logo="https://i.ibb.co/CbdPSX6/euro-star.png" group-title="Shqipëria",EUROSTAR
+#EXTINF:-1 tvg-id="EUROSTAR" tvg-logo="https://www.eurostartv.com.tr/img/logo.png" group-title="Shqipëria",EUROSTAR
 https://tgn.bozztv.com/trn03/gt-eurostar/index.m3u8
 #EXTINF:-1 tvg-logo="https://yts.ag/assets/images/IPTV VOD/Everything_Must_Go_2010/medium-cover.jpg" group-title="IPTV VOD",Everything Must Go (2010)
 http://www.deadlyblogger.com/NewRelease/mustgo.mp4
@@ -3432,7 +3432,7 @@ https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 https://archive.org/download/GettingGertiesGarter1927/Getting%20Gertie%27s%20Garter%201927.mp4
 #EXTINF:-1 tvg-id="GhostDimension.us@UK" tvg-logo="https://i.imgur.com/a0jOxez.png" group-title="Shqipëria",Ghost Dimension
 https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8
-#EXTINF:-1 tvg-logo="https://i2.wp.com/teaser-trailer.com/wp-content/uploads/The-House-new-poster.jpg" group-title="IPTV VOD",Ghost House (2017) [S-01]
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/3/8/7/7/1/6/387716-ghost-note-0-230-0-345-crop.jpg" group-title="IPTV VOD",Ghost House (2017) [S-01]
 http://dl.movieo.ir/dlha/New%20folder/Ghost.House.2017.720p.WEB-DL.MkvCage.mkv
 #EXTINF:-1 tvg-id="GhostHunters.us@UK" tvg-logo="https://i.imgur.com/KdBr6rG.png" group-title="Shqipëria",Ghost Hunters (1080p)
 https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8
@@ -4972,11 +4972,11 @@ https://archive.org/download/PelculaRetrocederNuncaRendirseJamms1986ONLINE/Pel%C
 https://nebulavault823.xyz/snowblink22.pro/file2/F6LRix+29VYB8FwvuhNN00jJQWyP9uQRhFHcBYxaDkvrIhcyZnxOV9J~Vz5fbRgv~Eam7XXhRt8zi4MuIdml9hijtn35Nj+9VsI7g+2+kIxrCWAMzhMqA1Nnjc3LAqX47ernTkvVSBy6CdSa4JqilAhwab8i528D0Syy5JnvDKY=/MTA4MA==/aW5kZXgubTN1OA==.m3u8
 #EXTINF:-1 tvg-logo="http://image.tmdb.org/t/p/w185/qD2UFEsha1HwyM8aR5jjEshUIMv.jpg" group-title="IPTV VOD",Nobody Needs To Know (2003)
 https://archive.org/download/Nobody_Needs_To_Know/nobody-needs-to-know_512kb.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w325/6yf5tQgzbLj1HomN6vGqfBggpx9.jpg" group-title="IPTV VOD",Nocturnal Animals (2016)
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/sm/upload/nu/i0/7z/nd/oHL437Dz1TGQMlKfpE6rSQJgMxb-0-600-0-900-crop.jpg?v=16ef03c9c1" group-title="IPTV VOD",Nocturnal Animals (2016)
 https://archive.org/download/NocturnalAnimals20161080pRemux/Nocturnal%20Animals%20(2016)%201080p%20Remux.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w325/6yf5tQgzbLj1HomN6vGqfBggpx9.jpg" group-title="SPANISH",Nocturnal Animals (2016)
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/sm/upload/nu/i0/7z/nd/oHL437Dz1TGQMlKfpE6rSQJgMxb-0-600-0-900-crop.jpg?v=16ef03c9c1" group-title="SPANISH",Nocturnal Animals (2016)
 https://archive.org/download/NocturnalAnimals20161080pFULLHD/Nocturnal%20Animals%20(2016)%201080p%20FULL%20HD.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w325/6yf5tQgzbLj1HomN6vGqfBggpx9.jpg" group-title="SPANISH",Nocturnal Animals (2016)*
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/sm/upload/nu/i0/7z/nd/oHL437Dz1TGQMlKfpE6rSQJgMxb-0-600-0-900-crop.jpg?v=16ef03c9c1" group-title="SPANISH",Nocturnal Animals (2016)*
 https://archive.org/download/NocturnalAnimals20161080p60FPS/Nocturnal%20Animals%20(2016)%201080p%2060%20FPS.mp4
 #EXTINF:-1 tvg-id="NollyAfrica.uk@SD" tvg-logo="https://i.imgur.com/IxtGpti.png" group-title="Movies",Nolly Africa (1080p)
 https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
@@ -8325,11 +8325,11 @@ https://wonder-samsung-uk.amagi.tv/720p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_c4ygx9c7kj.png" group-title="Shqipëria",Wonder (1080p)
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/ed/Wonder_Woman_%282017_film%29.jpg" group-title="SPANISH",Wonder Woman (2017)
-https://ia601505.us.archive.org/29/items/LaMaravillasDeLaVida201701/LaMaravillasDeLaVida2017_01.mp4
+http://deadlyblogger.com/NewRelease/wonderwoman.mp4
 #EXTINF:-1 tvg-logo="https://d1nao0k9edgivc.cloudfront.net/wp-content/uploads/2017/05/wwpost345.jpg" group-title="IPTV VOD",Wonder Woman (2017) [S-01]
-http://dl.movieo.ir/dlha/files/2017/Wonder.Woman.2017.720p.WEB-DL_(wWw.Movieo.IR).mkv.mp4
+http://deadlyblogger.com/NewRelease/wonderwoman.mp4
 #EXTINF:-1 tvg-logo="https://d1nao0k9edgivc.cloudfront.net/wp-content/uploads/2017/05/wwpost345.jpg" group-title="IPTV VOD",Wonder Woman (2017)* [S-01]
-http://dl.movieo.ir/dlha/files/2017/Wonder.Woman.2017.HC.720p.HDrip_(wWw.Movieo.IR).mkv.mp4
+http://deadlyblogger.com/NewRelease/wonderwoman.mp4
 #EXTINF:-1 tvg-logo="https://s-media-cache-ak0.pinimg.com/236x/9c/af/90/9caf90cee19d3c321a78cd6bf42e390d.jpg" group-title="IPTV VOD",World in My Corner (1956)
 https://archive.org/download/WorldInMyCorner1956/World%20In%20My%20Corner%201956.mp4
 #EXTINF:-1 tvg-id="WorldPokerTour.us@UK" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Shqipëria",World Poker Tour UK (1080p)
@@ -8436,3 +8436,5 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-id="Şaban Tv" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",Şaban Tv
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/saban-tv-hd
+#EXTINF:-1 tvg-logo="https://film.geourdu.com/wp-content/uploads/2016/07/10-Cloverfield-Lane-2016.jpg" group-title="IPTV VOD",10 Cloverfield Lane (2016)
+http://axstvdoble.mine.nu/peliculas%20agui/%280-9%29/10%20Cloverfield%20Lane%20%282016%29/10%20Cloverfield%20Lane%20%282016%29.mkv
