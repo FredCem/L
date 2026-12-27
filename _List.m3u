@@ -7,8 +7,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/1-tv-georgia
 #EXTINF:-1 tvg-logo="https://film.geourdu.com/wp-content/uploads/2016/07/10-Cloverfield-Lane-2016.jpg" group-title="IPTV VOD",10 Cloverfield Lane (2016)
 http://axstvdoble.mine.nu/peliculas%20agui/%280-9%29/10%20Cloverfield%20Lane%20%282016%29/10%20Cloverfield%20Lane%20%282016%29.mkv
-#EXTINF:-1 tvg-logo="https://cdn.traileraddict.com/content/vertigo-films/100-streets-poster.jpg" group-title="IPTV VOD",100 Streets (2016) [S-01]
-http://dl.movieo.ir/dlha/files/2016/film/100%20Streets%20(2016)%20BluRay%20720p%20700MB_(wWw.Movieo.IR).mkv.mp4
+#EXTINF:-1 group-title="IPTV VOD" tvg-id="Rogue One: A Star Wars Story (2016)",Rogue One: A Star Wars Story (2016)
+http://deadlyblogger.com/NewRelease/rogue1.mp4
 #EXTINF:-1 tvg-logo="https://i.jeded.com/i/101-dalmatians-one-hundred-and-one-dalmatians.25714.jpg" group-title="IPTV VOD",101 Dalmatians (1961)
 http://www.deadlyblogger.com/NewRelease/dal1.mp4
 #EXTINF:-1 tvg-logo="https://dg7kra6zb39sn.cloudfront.net/media/spotlight/page/poster-50932b1e-abf0-4f17-8e1a-357fb191953f.jpg" group-title="IPTV VOD",12 Years a Slave (2013)
@@ -1281,8 +1281,8 @@ http://dl.movieo.ir/dlha/files/Beyond%20the%20Tryline%20(2016)%20BluRay%20720p%2
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/besiktas-tv
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/1200px-Big_buck_bunny_poster_big.jpg" group-title="IPTV VOD",Big Buck Bunny (2008)
 https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4
-#EXTINF:-1 tvg-logo="https://i.jeded.com/i/big-jake.41430.jpg" group-title="IPTV VOD",Big Jake (1971)
-https://archive.org/download/BigJakeFullMovie1971JohnWayne/Big%20Jake%20full%20movie%201971%20John%20Wayne.mp4
+#EXTINF:-1 group-title="IPTV VOD" tvg-id="John Wick (2014)",John Wick (2014)
+http://deadlyblogger.com/NewRelease/johnwick.mp4
 #EXTINF:-1 tvg-logo="https://thedullwoodexperiment.files.wordpress.com/2017/03/0932f27c2a3937ffcb37061dd1ec69af.jpg" group-title="IPTV VOD",Billy Lynn's Long Halftime Walk (2016) [S-01]
 http://dl.movieo.ir/dlha/files/Billy.Lynns.Long.Halftime.Walk.2016.HDTC.450MB_(wWw.Movieo.IR).mkv
 #EXTINF:-1 tvg-logo="https://thedullwoodexperiment.files.wordpress.com/2017/03/0932f27c2a3937ffcb37061dd1ec69af.jpg" group-title="IPTV VOD",Billy Lynn's Long Halftime Walk (2016)* [S-01]
@@ -2305,8 +2305,8 @@ http://www.deadlyblogger.com/NewRelease/colors.mp4
 https://ia601501.us.archive.org/22/items/LaMaravillasDeLaVida201702/LaMaravillasDeLaVida2017_02.mp4
 #EXTINF:-1 tvg-logo="https://images-na.ssl-images-amazon.com/images/I/51q1ZmiLDmL._SY445_.jpg" group-title="IPTV VOD",Colossus and the Amazon Queen (1960)
 https://archive.org/download/ColossusTheAmazonQueen/Colossus%20&%20the%20Amazon%20Queen.mp4
-#EXTINF:-1 tvg-logo="http://teniesonline.ucoz.com/_ld/5/33395371.jpg" group-title="IPTV VOD",Colossus and the Headhunters (1963)
-https://archive.org/download/ColossusAndTheHeadhunters/Colossus%20and%20the%20Headhunters.mp4
+#EXTINF:-1 tvg-logo="http://static.rogerebert.com/uploads/movie/movie_poster/the-hateful-eight-2015/large_large_fqe8JxDNO8B8QfOGTdjh6sPCdSC.jpg" group-title="IPTV VOD" tvg-id="The Hateful Eight (2015)",The Hateful Eight (2015)
+http://deadlyblogger.com/NewRelease/hateful2015.mp4
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/44/Boys_town.jpg" group-title="PORTUGUESE",Com os Bracos Abertos (1938)
 https://archive.org/download/ComOsBracosAbertos1938Dubl/Com%20os%20Bra%C3%A7os%20Abertos%201938%20Dubl.mp4
 #EXTINF:-1 tvg-logo="http://img.soundtrackcollector.com/movie/large/Comanche_(1956).jpg" group-title="IPTV VOD",Comanche (1956)
@@ -3180,7 +3180,7 @@ https://archive.org/download/FrecklesComesHome1942/Freckles%20Comes%20Home%20194
 http://www.deadlyblogger.com/NewRelease/elm6.mp4
 #EXTINF:-1 tvg-logo="http://images.myIPTV VOD.net/images/film/cin/350x522/fid13150.jpg" group-title="IPTV VOD",Free Birds (2013)
 http://www.deadlyblogger.com/NewRelease/freebirds2013.mp4
-#EXTINF:-1 tvg-logo="http://i.imgur.com/mXKkuCn.jpg" group-title="IPTV VOD",Free Fall (2014)
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTY1NDgyNjkwM15BMl5BanBnXkFtZTgwODAyODc3MTE@._V1_.jpg" group-title="IPTV VOD",Free Fall (2014)
 https://archive.org/download/FreeFall2014720p/Free%20Fall%20(2014)%20720p.mp4
 #EXTINF:-1 tvg-logo="https://alchetron.com/cdn/Friday-1995-film-images-cb7c5851-5b0a-4534-a477-6f9563c3e43.jpg" group-title="IPTV VOD",Friday (1995)
 http://www.deadlyblogger.com/NewRelease/friday1.mp4
@@ -3420,8 +3420,8 @@ https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
 https://ia601507.us.archive.org/21/items/1960196004.mkv/1960-196004.mkv.mp4
 #EXTINF:-1 tvg-logo="https://pics.filmaffinity.com/gernika-130363359-large.jpg" group-title="IPTV VOD",Gernika (2016) [S-01]
 http://dl.movieo.ir/dlha/files/Guernica.2016.BluRay.720p.850MB_(wWw.Movieo.IR).mkv
-#EXTINF:-1 tvg-logo="http://www.hollywoodchicago.com/sites/default/files/getout.jpg" group-title="SPANISH",Get Out (2017)
-https://ia601500.us.archive.org/27/items/Cheverefans0012017/cheverefans%200012017.mp4
+#EXTINF:-1 group-title="IPTV VOD",Get on Up (2014)
+http://deadlyblogger.com/NewRelease/getonup.mp4
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/HXqRuKVIOxw/movieposter.jpg" group-title="IPTV VOD",Get the Girl (2017) [S-01]
 http://dl.movieo.ir/dlha/files/2017/Get.the.Girl.2017.720p_(wWw.Movieo.IR).mkv.mp4
 #EXTINF:-1 tvg-logo="https://fanart.tv/fanart/IPTV VOD/80389/movieposter/get-the-gringo-5318c47bd8299.jpg" group-title="IPTV VOD",Get the Gringo (2012)
@@ -3626,7 +3626,7 @@ https://archive.org/download/GumbyAdventuresPigeonInAPlumTree1/GUMBY/Gumby%20_%2
 https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="GURBET 24 TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",GURBET 24 TV
 http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://i.imgur.com/5NEqkLj.jpg" group-title="GURREN LAGAN",Gurren Lagann - 01 Bust Through the Heavens with Your Drill!! (2007) [!]
+#EXTINF:-1 tvg-logo="http://i.imgur.com/5NEqkLj.jpg" group-title="IPTV VOD",Gurren Lagann - 01 Bust Through the Heavens with Your Drill!! (2007) [!]
 https://archive.org/download/TengenToppaGurrenLagannDualAudioBD1080pComplete/Gurren%20Lagann%20%5BDual%20Audio%5D%20%5BBD%201080p%5D%20Episode%2001.mp4
 #EXTINF:-1 tvg-logo="http://i.imgur.com/5NEqkLj.jpg" group-title="GURREN LAGAN",Gurren Lagann - 02 I Said I'm Gonna Pilot That Thing!! (2007)
 https://archive.org/download/TengenToppaGurrenLagannDualAudioBD1080pComplete/Gurren%20Lagann%20[Dual%20Audio]%20[BD%201080p]%20Episode%2002.mp4
@@ -4608,8 +4608,8 @@ http://www.deadlyblogger.com/NewRelease/maleficent.mp4
 http://www.deadlyblogger.com/NewRelease/malibu1.mp4
 #EXTINF:-1 tvg-logo="http://fr.web.img6.acsta.net/c_215_290/medias/nmedia/18/93/33/68/20250265.jpg" group-title="IPTV VOD",Mama (2013)
 http://axstvdoble.mine.nu/peliculas%20agui/%28M%29/Mama%20%282013%29/Mama%20%282013%29%201080p%20Bdrip%20Dual-1%20%281%29.mkv
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/29/Man_from_Music_Mountain_FilmPoster.jpeg/220px-Man_from_Music_Mountain_FilmPoster.jpeg" group-title="IPTV VOD",Man from Music Mountain (1938)
-https://archive.org/download/ManFromMusicMountain1938/Man%20from%20Music%20Mountain%201938.mp4
+#EXTINF:-1 tvg-logo="X-Men: Apocalypse (2016)" group-title="IPTV VOD" tvg-id="X-Men: Apocalypse (2016)",X-Men: Apocalypse (2016)
+http://deadlyblogger.com/NewRelease/xmen2016.mp4
 #EXTINF:-1 tvg-logo="http://i.imgur.com/pptmf6L.jpg" group-title="IPTV VOD",Man of Courage (1943)
 https://archive.org/download/ManOfCourage1943/Man%20of%20Courage%201943.mp4
 #EXTINF:-1 tvg-logo="https://film.geourdu.com/wp-content/uploads/2015/02/Man-of-Steel-2013.jpg" group-title="IPTV VOD",Man of Steel (2013)
@@ -4630,7 +4630,7 @@ https://archive.org/download/MarVerde1947Dubl/Mar%20Verde%201947%20Dubl.mp4
 https://archive.org/download/maradona_201706/maradona.mp4
 #EXTINF:-1 tvg-logo="http://www.fesfilms.com/img/marching.jpg" group-title="IPTV VOD",Marching On! (1943)
 https://archive.org/download/WheresMyManTonightAkaMarchingOn1943/Where%27s%20My%20ManTonight%20aka%20Marching%20On%201943.mp4
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/ac/Marnie1.jpg/250px-Marnie1.jpg" group-title="PORTUGUESE",Marnie - Confissoes de uma Ladra (1964)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/ac/Marnie1.jpg/250px-Marnie1.jpg" group-title="IPTV VOD",Marnie - Confissoes de uma Ladra (1964)
 https://archive.org/download/MarnieConfissesDeUmaLadra1964Dubl/Marnie%2C%20Confiss%C3%B5es%20de%20uma%20Ladra%201964%20Dubl.mp4
 #EXTINF:-1 tvg-id="MarriedwithChildren.us@UK" tvg-logo="https://i.imgur.com/L9Epmtf.png" group-title="Shqipëria",Married with Children
 https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8
@@ -5866,9 +5866,9 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/
 http://www.deadlyblogger.com/NewRelease/rednose1964.mp4
 #EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/IPTV VOD/162960/162960_aa.jpg" group-title="IPTV VOD",Rules Don't Apply (2016)
 https://archive.org/download/RulesDontApply20161080pRemux/Rules%20Dont%20Apply%20(2016)%201080p%20Remux.mp4
-#EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/IPTV VOD/162960/162960_aa.jpg" group-title="SPANISH",Rules Don't Apply (2016)
+#EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/IPTV VOD/162960/162960_aa.jpg" group-title="IPTV VOD",Rules Don't Apply (2016)
 https://archive.org/download/RulesDontApply20161080pFULLHD/Rules%20Dont%20Apply%20(2016)%201080p%20FULL%20HD.mp4
-#EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/IPTV VOD/162960/162960_aa.jpg" group-title="SPANISH",Rules Don't Apply (2016)*
+#EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/IPTV VOD/162960/162960_aa.jpg" group-title="IPTV VOD",Rules Don't Apply (2016)*
 https://archive.org/download/RulesDontApply20161080p60FPS/Rules%20Dont%20Apply%20(2016)%201080p%2060%20FPS.mp4
 #EXTINF:-1 tvg-logo="http://www.schnittberichte.com/pics/SBs/200/617904/e_cover.jpg" group-title="IPTV VOD",Rumble in the Bronx (1995)
 https://archive.org/download/JackieChanRumbleInTheBronxFullMovieEnglishHD/Jackie%20Chan%20-%20Rumble%20in%20the%20Bronx%20[Full%20Movie%20English]%20HD.mp4
@@ -6996,8 +6996,8 @@ https://archive.org/download/HardyBoysNancyDrew/Season%2003/The%20Hardy%20Boys%2
 https://archive.org/download/HardyBoysNancyDrew/Season%2003/The%20Hardy%20Boys%20-%20Nancy%20Drew%20Mysteries%20-%2009%20-%20Game%20Plan.mp4
 #EXTINF:-1 tvg-logo="http://i.imgur.com/rFDRqdw.jpg" group-title="HARDY BOYS",The Hardy Boys - 03-10 Life on the Line (1979)
 https://archive.org/download/HardyBoysNancyDrew/Season%2003/The%20Hardy%20Boys%20-%20Nancy%20Drew%20Mysteries%20-%2010%20-%20Life%20on%20the%20Line.mp4
-#EXTINF:-1 tvg-logo="http://static.rogerebert.com/uploads/movie/movie_poster/the-hateful-eight-2015/large_large_fqe8JxDNO8B8QfOGTdjh6sPCdSC.jpg" group-title="IPTV VOD",The Hateful Eight (2015)
-https://archive.org/download/TheHatefulEight20151080pX26510bitJoy/The%20Hateful%20Eight%202015%20(1080p%20x265%2010bit%20Joy).mp4
+#EXTINF:-1 group-title="IPTV VOD" tvg-id="Buck Wild (2014)",Buck Wild (2014)
+https://archive.org/download/BuckWild2013720p/Buck.Wild.2013.720p.BluRay.x264.YIFY.mp4
 #EXTINF:-1 tvg-logo="http://www.asset1.net/tv/pictures/movie/the-hatton-garden-job-2017/Hatton-KA-1.jpg" group-title="IPTV VOD",The Hatton Garden Job (2017) [S-01]
 http://dl.movieo.ir/dlha/files/2017/The.Hatton.Garden.Job.2017.720p_(wWw.Movieo.IR).mkv.mp4
 #EXTINF:-1 tvg-logo="http://www.thepalacetheatre.org/wp-content/uploads/2016/06/Keaton-Haunted-House-Poster.jpg" group-title="IPTV VOD",The Haunted House (1921)
@@ -8438,3 +8438,5 @@ https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/saban-tv-hd
 #EXTINF:-1 tvg-logo="https://film.geourdu.com/wp-content/uploads/2016/07/10-Cloverfield-Lane-2016.jpg" group-title="IPTV VOD",10 Cloverfield Lane (2016)
 http://axstvdoble.mine.nu/peliculas%20agui/%280-9%29/10%20Cloverfield%20Lane%20%282016%29/10%20Cloverfield%20Lane%20%282016%29.mkv
+#EXTINF:-1 tvg-logo="http://www.hollywoodreporter.com/sites/default/files/custom/Aaron/GOTG2_Teaser_Online_1_Sheet_v2_Lg.jpg" group-title="IPTV VOD",Guardians of the Galaxy (2014)
+http://deadlyblogger.com/NewRelease/guardians2014.mp4
