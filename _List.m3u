@@ -995,7 +995,7 @@ https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/medhigh.m3u8
 #EXTINF:-1 tvg-id="CİNE 6" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",CİNE 6
 https://canli.cine6tv.com.tr:3614/stream/play.m3u8
-#EXTINF:-1 tvg-id="DENiZ POSTASI TV" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Turkish TV",DENiZ POSTASI TV
+#EXTINF:-1 tvg-id="DENiZ POSTASI TV" tvg-logo="https://pbs.twimg.com/profile_images/1593229498392133632/9CeaI16I.png" group-title="Turkish TV",DENiZ POSTASI TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 tvg-id="İSVİÇRE TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",İSVİÇRE TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
