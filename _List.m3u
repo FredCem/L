@@ -119,10 +119,10 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-l
 http://32.shqiptv.org/korca/albplus/index.m3u8
 #EXTINF:-1 tvg-id="Teuta TV" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/TeutaTv_logo_60ea37aaae99c_thumb.jpg" group-title="Shqipëria",Teuta TV
 http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TV Arberia Retro Hits" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxf-YWHVk2jlYrloVsGM1GPf3N5v7LIyTvoN717o12cQ&s=10" group-title="Shqipëria",TV Arberia Retro Hits
+https://t2.tvmak.com/tv/rtviliridaHumor.m3u8?obq463h9d0
 #EXTINF:-1 tvg-id="TV Opoja HD (AL)" tvg-logo="https://image.winudf.com/v2/image/dHYub3BvamEubGl2ZV9pY29uXzE1MTcwMDI0NTBfMDQ2/icon.png?w=280&fakeurl=1" group-title="Shqipëria",TV Opoja HD (AL)
 https://5a1178b42cc03.streamlock.net/tvopoja/tvopoja/chunklist_w1147435192.m3u8
-#EXTINF:-1 tvg-id="TV Arberia Retro Hits" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Shqipëria",TV Arberia Retro Hits
-https://t2.tvmak.com/tv/rtviliridaHumor.m3u8?obq463h9d0
 #EXTINF:-1 tvg-id="TV Kopliku" tvg-logo="https://livetvcentral.com/imgs/tvs/1721.jpg" group-title="Shqipëria",TV Kopliku
 https://t3.tvmak.com/tv/TVKOPLIKU.m3u8?uhAJVCSlcm
 #EXTINF:-1 tvg-id="BESA TV" tvg-logo="https://g0eylj1rzj.gjirafa.net/media/zztyzt/thumbnails/retina.jpg" group-title="Shqipëria",BESA TV
