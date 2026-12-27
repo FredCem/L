@@ -833,10 +833,10 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
 https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkish TV",TRT 1
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
-#EXTINF:-1 tvg-id="ATV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Turkish TV",ATV
-https://trkvz-live.ercdn.net/atvhd/atvhd_1080p.m3u8?st=azuV73QG5qP5K03xElJdvw&e=1798448606
 #EXTINF:-1 tvg-id="SHOW TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_03fxansf28.png" group-title="Turkish TV",SHOW TV
 https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=9190to770lrc&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
+#EXTINF:-1 tvg-id="ATV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Turkish TV",ATV
+https://trkvz-live.ercdn.net/atvhd/atvhd_1080p.m3u8?st=azuV73QG5qP5K03xElJdvw&e=1798448606
 #EXTINF:-1 tvg-id="KANAL D" tvg-logo="https://i.ibb.co/hf2mSz5/kanal-d.png" group-title="Turkish TV",KANAL D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="STAR TV" tvg-logo="https://i.ibb.co/hY3Z8zx/star-tv.png" group-title="Turkish TV",STAR TV
@@ -1767,8 +1767,8 @@ https://csm-e-eb.csm.tubi.video/csm/extlive/tubiprd01,Cloudfront-WVTM.m3u8
 https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 #EXTINF:-1 tvg-id="LIVExLIVE (1080p)" group-title="Shqipëria" tvg-logo="https://i.imgur.com/KFzEoed.png",LIVExLIVE (1080p)
 https://livestream.liveone.com/lc1/p1.m3u8
-#EXTINF:-1 tvg-id="The Lord of the Rings: The Two Towers (2002)" tvg-logo="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w780/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg" group-title="Shqipëria",The Lord of the Rings: The Two Towers (2002)
-https://tgtria1dbw.xyz/file2/MHT6IrlPl3POa43jjhPvF5HkFOJ+fAgeO46Pep+yanpLXAQFkxmU1vQIERqGvpuCb~Ff20+9gGDVteGH+1dcrt7vX5jMaxGex1C8N5eBO4B4OwR4eVPS3XynkPNqUrRyByPRqdnLFm4BdTIJigkXsry47OpgXLaXVbSBFyCYlVo=/cGxheWxpc3QubTN1OA==.m3u8
+#EXTINF:-1 tvg-id="The Lord of the Rings: The Two Towers (2002)" tvg-logo="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w780/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg" group-title="IPTV VOD",The Lord of the Rings: The Two Towers (2002)
+http://www.deadlyblogger.com/NewRelease/twotowers.mp4
 #EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Shqipëria" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
 https://edge66.magictvbox.com/liveApple/al_majd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="rtvpendimi" tvg-logo="https://www.rtvpendimi.com/uploads/thumbs2/c48d4864869556904ae9eee642d3b78d-96.webp" group-title="Shqipëria",RTV PENDIMI 2
@@ -2140,3 +2140,5 @@ https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/720
 https://183.giatvcdn.com/ssh101/ssh101/dodonatv3/playlist.m3u8
 #EXTINF:-1 tvg-id="Dove Channel Live" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/37f04d7a278b2362e52f0e06d1216bed.webp" group-title="Shqipëria",Dove Channel Live
 https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="The Lord of the Rings: The Return of the King (2003)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStMCmz2QwNVBu2SQ1MxJXtWXif0J_wiK1zSuJxVOF-vw&s=10" group-title="IPTV VOD",The Lord of the Rings: The Return of the King (2003)
+http://www.deadlyblogger.com/NewRelease/returnking1.mp4
