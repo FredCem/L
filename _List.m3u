@@ -55,7 +55,7 @@ http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
 http://178.33.11.6:8696/live/rtshshqip/playlist.m3u8
 #EXTINF:-1 tvg-id="RTSHSport.al@SD" tvg-logo="https://livetvcentral.com/imgs/tvs/1711.jpg" group-title="Shqipëria",RTSH Sport (1080p)
 http://178.33.11.6:8696/live/rtshsport/playlist.m3u8
-#EXTINF:-1 tvg-id="Syri.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_37mzytzm4h.png" group-title="Shqipëria",Syri (720p)
+#EXTINF:-1 tvg-id="Syri.al" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_37mzytzm4h.png" group-title="Shqipëria",Syri TV
 https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="TringTring.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_kvjy72evyz.png" group-title="Shqipëria",Tring Tring (1080p)
 http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
@@ -93,7 +93,7 @@ http://stream.tvdielli.com:8081/dielli/index.m3u8
 https://5a1178b42cc03.streamlock.net/tvopoja/tvopoja/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://www.syri-vision.tv/wp-content/uploads/2021/01/syri_logo_white.png" group-title="Shqipëria",TV Syri (720p)
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
-#EXTINF:-1 tvg-id="T HD" tvg-logo="https://whatsondisneyplus.b-cdn.net/wp-content/uploads/2020/12/star-logo.png" group-title="Shqipëria",T HD
+#EXTINF:-1 tvg-id="starplus-tv.com/category/programe-tv/" tvg-logo="https://whatsondisneyplus.b-cdn.net/wp-content/uploads/2020/12/star-logo.png" group-title="Shqipëria",Star Plus HD
 https://t3.tvmak.com/tv/STARPLUS.m3u8?9DNwYOEG86
 #EXTINF:-1 tvg-id="RTV AlbSE" tvg-logo="https://tvmak.com/img/tv/albse.png" group-title="Shqipëria",RTV AlbSE
 https://t2.tvmak.com/tv/rtvAlbSE4.ts
@@ -112,7 +112,7 @@ https://t1.tvmak.com/tv/TVERA.m3u8?tvS2xkdAcN
 #EXTINF:-0 tvg-id="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/News_24_%28Albania%29.svg" group-title="Shqipëria",News 24 HD
 https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ALBTVUSA Live" tvg-logo="https://okteve.com/wp-content/uploads/media/54b7de4048750f1ba408aef3278a35f9-196x126.jpeg" group-title="Shqipëria",ALBTVUSA Live
-https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/Et_VLFcMv_BTtKZHEThLIw/1798333640/media_mpegts_0.m3u8?channel_id=52515&source=othersites&device_id=9121269113-2a9178ce5b52765eb416889537efad28&lcp=2&client_id=382251584197608567&play_id=1798247240936175
+https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/JSOtsoeqfOvURTGA2wmSOw/1798486923/media_mpegts_0.m3u8?channel_id=52515&source=othersites&device_id=9121269113-2a9178ce5b52765eb416889537efad28&lcp=2&client_id=912890335735865075&play_id=1798400523199504
 #EXTINF:-1 tvg-id="T7 - Drejtpërdrejt" tvg-logo="https://g0eylj1rzj.gjirafa.net/storage/images/channel/desktop/t7.jpg" group-title="Shqipëria",T7 - Drejtpërdrejt
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/rewind-14400.m3u8
 #EXTINF:-1 tvg-id="Korça TV +" tvg-logo="https://sites.google.com/sitesv-images-rt/APXyLQeofyZiH0YkksJv2fW7a86d3qGeMceOo13yCpnSRLx9aHXN9eA7PFiHukEdFEHexN2LSeel8Dp_51e_TFex0p1gTI06xHv9LBylPke0QGshYhZs3OIaIhsF4tSHbEreHZCTuNr5HgxUud78fSnoKwdz4TmQDqetSP3rcMsdqRGJLQ4Y8ZtZLaFuGL2W=w16383" group-title="Movies",Korça TV+
