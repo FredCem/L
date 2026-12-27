@@ -296,13 +296,13 @@ https://30a-tv.com/feeds/720p/52.m3u8
 #EXTINF:-1 tvg-id="WildEarth" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wild_Earth.png" group-title="Shqipëria",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:-1 tvg-id="CNBC Arabia (1080p)" tvg-logo="https://banner2.cleanpng.com/20181125/rqq/kisspng-cnbc-arabiya-cnbc-africa-arab-world-cnbc-tv18-5bfb268ab26733.1855524815431860587308.jpg" group-title="Shqipëria",CNBC Arabia (1080p)
-https://cnbc-live.akamaized.net/cnbc/master_1080p.m3u8
+https://cnbc-live.akamaized.net/cnbc/master.m3u8
 #EXTINF:-1 tvg-id="Brat TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi3z4KYkMvkP9oK4GHg6sU_oEtM_bJ0BeiTMVaGGiaala45f-VRM--qHM&s=10" group-title="Shqipëria",Brat TV
 https://brat-samsung-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Made In Hollywood" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_hrc9sps1kc.png" group-title="Shqipëria",Made In Hollywood
 https://connection3-ent-nz.samsung.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="KBS World (720p)" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_sjrm0nee95.png" group-title="Shqipëria",KBS World (720p)
-https://wms4-kortv.akamaized.net/a_live/63719963/smil:20ch011.smil/playlist.m3u8
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODU3MTM2M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=GTj145DD4pWzkcJTOBrp8i7snWJijR3tMgVG9wpV12Dz6g-BW7td3V5~WSxlZqSup0GJX3DakX13nJIRA9hrLok90o69w0Dbg26SWFGqXfoSf-8saAKrlwRFpwmbvBGWHhy5S0C8sBYfp5GI1aexT0-Qbm6mGKGXuTMtp-ilN7j5nvTcHT8H21yTDpd8ceHCMH-Yv3dZi4BcpCFuMoBzI0Nn1BEi8iZYRgvOc2sWZ1W8BI3GwY7f~k3jYcxiGwQlh~pjdZJZ4likRCvea8Nw8RVBJ7CRCJn2mTQI0PEqgWKywEJkuFKOkTxuHYXrIkO1fQpUMgIRcH6cSfRhZaBPuQ__
 #EXTINF:-1 tvg-id="Eman TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_46790q0bet.png" group-title="Shqipëria",Eman TV
 https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="ANT1 Live Stream" tvg-logo="https://i.imgur.com/PWGMnzW.jpg" group-title="Shqipëria",ANT1 Live Stream
