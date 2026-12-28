@@ -3,8 +3,6 @@
 https://tringliveviz.akamaized.net/delta/105/out/u/1220_1.m3u8
 #EXTINF:-1 tvg-id="AlbDreams TV (720p)" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlbdreamsTv_logo_6025b12f8d21d_thumb.jpg" group-title="Shqipëria",AlbDreams TV (720p)
 https://t3.tvmak.com/tv/Albdreamstv.m3u8?9DNwYOEG86
-#EXTINF:-1 tvg-id="1Almere TV (720p)" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_bvsms7p0rj.png" group-title="Shqipëria",1Almere TV (720p)
-https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-logo="https://okteve.com/wp-content/uploads/media/1b0a086d8e1dd2ef445f191767613c1c-520x293.jpeg" group-title="Shqipëria",AlbKanale Music TV HD (1080p)
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="ALBTVUSA Live" tvg-logo="https://okteve.com/wp-content/uploads/media/54b7de4048750f1ba408aef3278a35f9-196x126.jpeg" group-title="Shqipëria",ALBTVUSA Live
@@ -13,10 +11,10 @@ https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/JSOtsoeqfOvURTGA2wmSO
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Alb’swiss TV" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2020/04/Alb%E2%80%99swiss-TV-Live-TV-Online.png?resize=696%2C392&ssl=1" group-title="Shqipëria",Alb’swiss TV
 https://livetv.albswiss.com/Albswiss/live/playlist.m3u8
-#EXTINF:-1 tvg-id="1KZN TV (576p)" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg" group-title="Turkish TV",1KZN TV (576p)
-https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-logo="https://a2news.com/images/logonew.svg" group-title="Shqipëria",A2 CNN (1080p)
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="1KZN TV (576p)" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg" group-title="Turkish TV",1KZN TV (576p)
+https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlpoTV.al@SD" tvg-logo="https://onlinetvplayer.com/images/logos/rz9ekqwp.png" group-title="Shqipëria",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 #EXTINF:-1 tvg-id="1TV (720p)" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Shqipëria",1TV (720p)
@@ -127,10 +125,10 @@ http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 tvg-id="ACTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/actv-be.png" group-title="Shqipëria",ACTV
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
-#EXTINF:-1,8enyk_480p_1mbps.mp4
-http://media-es-am.crackle.com/1/g/x0/8enyk_480p_1mbps.mp4?
 #EXTINF:-1 tvg-id="Addis TV (720p)" tvg-logo="https://i.imgur.com/kqHWrZ9.png" group-title="Shqipëria",Addis TV (720p)
 https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8
+#EXTINF:-1,8enyk_480p_1mbps.mp4
+http://media-es-am.crackle.com/1/g/x0/8enyk_480p_1mbps.mp4?
 #EXTINF:-1 tvg-id="Adinkra TV (1080p)" tvg-logo="https://i.imgur.com/uwuSXJ8.png" group-title="Shqipëria",Adinkra TV (1080p)
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 #EXTINF:-1 tvg-id="ADN 40 (720p)" tvg-logo="https://www.adn40.mx/pf/resources/images/global/logo-envivo.webp?d=203&mxId=00000000" group-title="Shqipëria",ADN 40 (720p)
@@ -155,10 +153,26 @@ https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Al Jazeera Live" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/330px-Aljazeera_eng.svg.png" group-title="Shqipëria",Al Jazeera Live
 https://live-hls-web-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Shqipëria" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
-https://edge66.magictvbox.com/liveApple/al_majd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Alpo TV" tvg-logo="https://onlinetvplayer.com/images/logos/rz9ekqwp.png" group-title="Shqipëria",Alpo TV
 https://vs.sednastream.com:1936/alportv/alportv/chunklist_w56815498.m3u8
+#EXTINF:-1 tvg-id="ATV Chicago" tvg-logo="https://g0eylj1rzj.gjirafa.net/media/zyq001/thumbnails/standart.jpg" group-title="Shqipëria",ATV Chicago
+https://glb.bozztv.com/glb/ssh101/atvchicago/playlist.m3u8
+#EXTINF:-1 tvg-id="Aurora Media Films (720p)" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_p7hfqvahy9.png" group-title="Shqipëria",Aurora Media Films (720p)
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+#EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_k6rxcgfvyw.png" group-title="Shqipëria",Bang Bang (576p)
+http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
+#EXTINF:-1 tvg-id="Ballerina HD 2025" tvg-logo="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w780/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg" group-title="Shqipëria",Ballerina HD 2025
+https://tmstr5.neonhorizonworkshops.com/pl/H4sIAAAAAAAAAw3O3XaCIAAA4Fci_4rd7SykaHImgih3JGwkWNY8J_Lpt.8JPqOHjSm21ljwvbXJALOttUbnBSx2u2IH3tqDci1WYzOFkaXDSmW8KE84C3XGuCtrH3H9go92z1Ihby.RBEKvNFHSlQajl55gqzxdNF7AeYq_g1f3U_IE50Bik5ALFe6Dg6VvDixvcC6Mh_HMFWZXouvxPVcgHDgKx0GGlQZ61yjsBw.fVTAPtppebVylOMW9J5kMtJZoZrIss89k1nZSJUtJtKhKFRfRcL8K9JNLAaXoqLbBnUQ5Vxq4I9sLUAMyN5je2Ej.76433kWDFmqE6yiiaphY1nfHlE2xE9f5S3AA_wDb5KnAQQEAAA--/master.m3u8
+#EXTINF:-1 tvg-id="CineLife" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_q9jy1qtv50.png" group-title="Shqipëria",CineLife
+https://magnoliaa-cinelife-oando-n6z8u.amagi.tv/playlist/magnoliaA-cinelife-oando/cb573d167e6c678a9ad43e6fd7ef4282847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258ae7e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7abe258448d69a9b1014e902a45fa83439fd401b284d009834b8075f3119490f68e8643d0e42c52937f8ab5a2c54007fbb54ad1a468b8d38e6c3ddc423c470a50f5d1eb942c12a7378ed8659db1d24bf001da8165a06d32a9099b4efe5ee2ad07c8c5932981beb3dd575337e6b733d1a53d87d2e8cd1449d550f2b0eed47d7598bc7312229b3d89767c6ad995cf65180a84249bc1a69410ac7a7b085b99ae12c370d3c73abd28cfd5fd9b3c0d6066133dbf52b091571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca37f070b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c829faa214edb388123a1a6407c0bed194ea4fb1639d8a0246eb4346f/107/1920x1080_5058864/index.m3u8
+#EXTINF:-1 tvg-id="Drita TV HD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_pte4wa3z46.png" group-title="Shqipëria",Drita TV HD
+https://radiodrita.protokolldns.xyz/radiodrita/index.m3u8
+#EXTINF:-1 tvg-id="DTV Kosove" tvg-logo="https://yt3.googleusercontent.com/0GtDwGIM0FIdMJ5ktHUFICzmP6B3WUQmpSf4ljejxwxjdvV2F3POW-oqDatlX3QLjbG3oHTZpA=s900-c-k-c0x00ffffff-no-rj" group-title="Shqipëria",DTV Kosove
+https://t2.tvmak.com/tv/DASMATV.m3u8?9DNwYOEG86
+#EXTINF:-1 tvg-id="Dubai One" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/dev/2023/elogos-ar/dubaione-logo.png" group-title="Shqipëria",Dubai One
+https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist_b1800000.m3u8
+#EXTINF:-1 source-page="https://makkahlive.net/en/islamic-tv/almajd-quran" group-title="Shqipëria" tvg-id="AlMajdHolyQuran.sa" tvg-logo="https://almajdtv.com/media/almajd-logo.png",Almajd Quran
+https://edge66.magictvbox.com/liveApple/al_majd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Alvin Channel TV" tvg-logo="https://play-lh.googleusercontent.com/BzTtwyCZGiq2IR4jd5V1N7GLKqd7l8fXvUXJigps_AHmq4B0xjL5_UqEjAX0HGT7zZE=w240-h480-rw" group-title="Shqipëria",Alvin Channel TV
 https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="Amazing Discoveries TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_n6etqxjf6z.png" group-title="Shqipëria",Amazing Discoveries TV
@@ -167,6 +181,8 @@ https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 https://rotvonline.com/u92frc/index.m3u8?token=b19284b8b54510d6ff3bf69a26672cab59e26ad1-630a637d8e476166fbec38e421c1537b-1757794617-1757783817
 #EXTINF:-1 tvg-id="AMC Absolute Reality" tvg-logo="https://i.imgur.com/Gtwk8ic.png" group-title="Shqipëria",AMC Absolute Reality
 https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="1Almere TV (720p)" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_bvsms7p0rj.png" group-title="Shqipëria",1Almere TV (720p)
+https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-id="AMG TV" tvg-logo="https://i.imgur.com/Ocro6qo.png" group-title="Shqipëria",AMG TV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 #EXTINF:-1 tvg-id="ANADOLUNET TV" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Shqipëria",ANADOLUNET TV
@@ -205,16 +221,12 @@ http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chucklist.m3u8
 https://5ed325193d4e1.streamlock.net:444/LiveTV/ATLHD/chunklist_w1370900855.m3u8
 #EXTINF:-1 tvg-id="ATNBanglaUK.uk@SD" tvg-logo="https://i.imgur.com/vFpjggf.png" group-title="Shqipëria",ATN Bangla UK (576p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ATV Chicago" tvg-logo="https://g0eylj1rzj.gjirafa.net/media/zyq001/thumbnails/standart.jpg" group-title="Shqipëria",ATV Chicago
-https://glb.bozztv.com/glb/ssh101/atvchicago/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV HD" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",ATV HD
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48846
 #EXTINF:-1 tvg-id="ATV HD" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",ATV HD
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48847
 #EXTINF:-1 tvg-id="AuctionHunters.de@GB" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="Shqipëria",Auction Hunters (Germany) GB
 https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
-#EXTINF:-1 tvg-id="Aurora Media Films (720p)" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_p7hfqvahy9.png" group-title="Shqipëria",Aurora Media Films (720p)
-https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Shqipëria",Autentic History (1080p)
 https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Shqipëria",Autentic Travel (1080p)
@@ -237,10 +249,6 @@ https://operativmm.az/tvs/az/stream9/index.m3u8
 http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 #EXTINF:-1 tvg-id="Bahrain International" tvg-logo="https://livetvcentral.com/imgs/tvs/1083.jpg" group-title="Shqipëria",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_k6rxcgfvyw.png" group-title="Shqipëria",Bang Bang (576p)
-http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
-#EXTINF:-1 tvg-id="Ballerina HD 2025" tvg-logo="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w780/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg" group-title="Shqipëria",Ballerina HD 2025
-https://tmstr5.neonhorizonworkshops.com/pl/H4sIAAAAAAAAAw3O3XaCIAAA4Fci_4rd7SykaHImgih3JGwkWNY8J_Lpt.8JPqOHjSm21ljwvbXJALOttUbnBSx2u2IH3tqDci1WYzOFkaXDSmW8KE84C3XGuCtrH3H9go92z1Ihby.RBEKvNFHSlQajl55gqzxdNF7AeYq_g1f3U_IE50Bik5ALFe6Dg6VvDixvcC6Mh_HMFWZXouvxPVcgHDgKx0GGlQZ61yjsBw.fVTAPtppebVylOMW9J5kMtJZoZrIss89k1nZSJUtJtKhKFRfRcL8K9JNLAaXoqLbBnUQ5Vxq4I9sLUAMyN5je2Ej.76433kWDFmqE6yiiaphY1nfHlE2xE9f5S3AA_wDb5KnAQQEAAA--/master.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/BBC_Alba_2021.svg/500px-BBC_Alba_2021.svg.png" group-title="Shqipëria",BBC Alba [Geo-blocked]
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="Shqipëria",BBC Four (720p) [Not 24/7]
@@ -391,8 +399,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3
 https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
 #EXTINF:-1 tvg-id="ChannelS.uk@SD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_z0aeepf7w6.png" group-title="Shqipëria",Channel S (United Kingdom) (576p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CineLife" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_q9jy1qtv50.png" group-title="Shqipëria",CineLife
-https://magnoliaa-cinelife-oando-n6z8u.amagi.tv/playlist/magnoliaA-cinelife-oando/cb573d167e6c678a9ad43e6fd7ef4282847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258ae7e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7abe258448d69a9b1014e902a45fa83439fd401b284d009834b8075f3119490f68e8643d0e42c52937f8ab5a2c54007fbb54ad1a468b8d38e6c3ddc423c470a50f5d1eb942c12a7378ed8659db1d24bf001da8165a06d32a9099b4efe5ee2ad07c8c5932981beb3dd575337e6b733d1a53d87d2e8cd1449d550f2b0eed47d7598bc7312229b3d89767c6ad995cf65180a84249bc1a69410ac7a7b085b99ae12c370d3c73abd28cfd5fd9b3c0d6066133dbf52b091571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca37f070b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c829faa214edb388123a1a6407c0bed194ea4fb1639d8a0246eb4346f/107/1920x1080_5058864/index.m3u8
 #EXTINF:-1 tvg-id="Circle (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Circle_Network_logo.svg/960px-Circle_Network_logo.svg.png" group-title="Shqipëria",Circle (1080p)
 https://circle-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Classic Movies" tvg-logo="https://www.mytvsuper.com/seo_logo_600x316.png" group-title="Shqipëria",Classic Movies
@@ -471,12 +477,6 @@ https://dost.stream.emsal.im/tv/live.m3u8
 https://tvsms.club/tvz.php?kanal=dost&file=.m3u8
 #EXTINF:-1 tvg-id="Dove Channel Live" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/37f04d7a278b2362e52f0e06d1216bed.webp" group-title="Shqipëria",Dove Channel Live
 https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="Drita TV HD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_pte4wa3z46.png" group-title="Shqipëria",Drita TV HD
-https://radiodrita.protokolldns.xyz/radiodrita/index.m3u8
-#EXTINF:-1 tvg-id="DTV Kosove" tvg-logo="https://yt3.googleusercontent.com/0GtDwGIM0FIdMJ5ktHUFICzmP6B3WUQmpSf4ljejxwxjdvV2F3POW-oqDatlX3QLjbG3oHTZpA=s900-c-k-c0x00ffffff-no-rj" group-title="Shqipëria",DTV Kosove
-https://t2.tvmak.com/tv/DASMATV.m3u8?9DNwYOEG86
-#EXTINF:-1 tvg-id="Dubai One" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/dev/2023/elogos-ar/dubaione-logo.png" group-title="Shqipëria",Dubai One
-https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist_b1800000.m3u8
 #EXTINF:-1 tvg-id="Dream Türk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/dream-turk-tr.png" group-title="Shqipëria",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="Dubai Sports One" tvg-logo="https://yt3.googleusercontent.com/fw3l7B3dFohbaCxcrFVtR0KDs7PADWar-1CflgqqEATrvO3c6hPDXt44mPXmlbDxEnPWAScxD9I=s900-c-k-c0x00ffffff-no-rj" group-title="Shqipëria",Dubai Sports One
@@ -621,7 +621,7 @@ https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
 #EXTINF:-1 tvg-id="GS Tv" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",GS Tv
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/gs-tv
 #EXTINF:-1 tvg-id="GUNEYDOGU TV" tvg-logo="https://www.guneydogutv.com/resimler/logo.webp?v=8" group-title="Shqipëria",GUNEYDOGU TV
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Hallmark Movies & Mysteries East Live" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/267cffbdc5db5058e88330d0a496a846.webp" group-title="Shqipëria",Hallmark Movies & Mysteries East Live
 https://live-content.xumo.com/2777/content/XM001DDP8HHU8D/25245583/master.m3u8
 #EXTINF:-1 tvg-id="HARD KNOCKS" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_0prg0y63pv.png" group-title="Shqipëria",HARD KNOCKS
@@ -6183,7 +6183,7 @@ https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4uOlAFovMCv9sPzNGgRiNUk/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="BBC NEWS" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" tvg-id="BBCNews.uk",BBC NEWS
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="ALJAZEERA" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-id="AlJazeeraEnglish.qa",ALJAZEERA
-https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4hvSa33wJ6oXu46P5Zggecs/m3u8
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-id="FNWSANZ" tvg-name="FOX NEWS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3j4zEQ1vY4ED57qDSgypao8V3S8zbAZJbr8X7_lGKXkv.png",FOX NEWS
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4rxfhgjkkbMNQ5SnBlu0YKY/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="RT ENGLISH" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3j4zEQ1vY4ED57qDSgypao98-QUkdaXelHw9gKHlQv5p9A5QM_9uB-1yt1VF_tah-g.png",RT ENGLISH
