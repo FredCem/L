@@ -1614,12 +1614,12 @@ https://592f1881b3d5f.streamlock.net/5ocaktv/5ocaktv/chunklist_w1939638168.m3u8
 https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8
 #EXTINF:-1 tvg-id="AL ZAHRA TURK TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",AL ZAHRA TURK TV
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ALANYA ATV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",ALANYA ATV
-https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="İLK TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",İLK TV
 https://592f1881b3d5f.streamlock.net:1443/santraltv_294/santraltv_294/playlist.m3u8
 #EXTINF:-1 tvg-id="KANAL 13" tvg-logo="https://i.imgur.com/Wa5L7HJ.jpeg" group-title="Turkish TV",KANAL 13
 https://medya.kesintisizyayin.com:3423/stream/play.m3u8
+#EXTINF:-1 tvg-id="ALANYA ATV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",ALANYA ATV
+https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KANAL 15" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-15-tr.png" group-title="Turkish TV",KANAL 15
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 #EXTINF:-1 tvg-id="KANAL 19" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Turkish TV",KANAL 19
