@@ -39,7 +39,7 @@ https://hls.4utv.live/hls/stream.m3u8
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/tv85canli-hd-izle
 #EXTINF:-1 tvg-id="5Cops.us@UK" tvg-logo="https://i.imgur.com/QFPRaXK.png" group-title="Shqipëria",5 Cops
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
-#EXTINF:-1 tvg-id="5 OCAK TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",5 OCAK TV
+#EXTINF:-1 tvg-id="5 OCAK TV" tvg-logo="https://yt3.googleusercontent.com/6acO_5RjXqFdc9uCxIbJ4qIGCe6SjXKwx3Ia0rqPi_kPu6yK9NimVnD7D6nLBtsS7T3KXzGyVQ=s900-c-k-c0x00ffffff-no-rj" group-title="Turkish TV",5 OCAK TV
 https://592f1881b3d5f.streamlock.net/5ocaktv/5ocaktv/chunklist_w1939638168.m3u8
 #EXTINF:-1 tvg-id="5AAB TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/jrGrfof.png" group-title="Shqipëria",5AAB TV (720p) [Not 24/7]
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
