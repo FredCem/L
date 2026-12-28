@@ -1,5 +1,5 @@
 #EXTM3U8 x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml"
-#EXTINF:-1 tvg-id="Vizion Plus" tvg-logo="https://www.vizionplus.tv/wp-content/themes/vizionplus/assets/images/logo.png" group-title="Shqipëria",Vizion Plus
+#EXTINF:-1 tvg-id="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqipëria",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/1220_1.m3u8
 #EXTINF:-1 tvg-id="AlbDreams TV (720p)" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlbdreamsTv_logo_6025b12f8d21d_thumb.jpg" group-title="Shqipëria",AlbDreams TV (720p)
 https://t3.tvmak.com/tv/Albdreamstv.m3u8?9DNwYOEG86
@@ -1000,7 +1000,7 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915
 https://koprulu4.global.ssl.fastly.net/ctv/?url=https://tv.canlitv.vip/semerkand-tv
 #EXTINF:-1 tvg-id="SINEMA 1001" tvg-logo="https://1001.sinematv.com.tr/content/logo/SINEMATV-1001-GRI.png" group-title="Turkish TV",SINEMA 1001
 https://tv1.arectv30.sbs/live/sinema1001.m3u8
-#EXTINF:-1 tvg-id="SINEMA AKSIYON 2" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sinema-aksiyon-tr.png" group-title="Turkish TV",SINEMA AKSIYON 2
+#EXTINF:-1 tvg-id="SINEMA AKSIYON 2" tvg-logo="https://aksiyon2.sinematv.com.tr/content/logo/SINEMATV-AKSIYON-2.png" group-title="Turkish TV",SINEMA AKSIYON 2
 https://tv1.arectv30.sbs/live/sinemaaksiyon2.m3u8
 #EXTINF:-1 tvg-id="SINEMA KOMEDI" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/sinema-komed.png" group-title="Turkish TV",SINEMA KOMEDI
 https://tv1.arectv30.sbs/live/sinemakomedi.m3u8
@@ -5982,7 +5982,7 @@ https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4rOc9CrxSNEfh9NPDVt5ck8/m3u8
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4g6Cz-2F6vhszXsxpISUoXM/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="METRO TV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9GLMwPPwqUugDAUiwa6-mm.png",METRO TV
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4tpe-QMcCbAC8xXMuibp0KU/m3u8
-#EXTINF:-1 group-title="IPTVforPC" tvg-name="KOMPAS TV" tvg-logo="https://i.ytimg.com/vi/uCrRnN3VCoU/hqdefault.jpg" tvg-id="Kompas.TV.id",KOMPAS TV
+#EXTINF:-1 group-title="IPTVforPC" tvg-name="KOMPAS TV" tvg-logo="https://livetvcentral.com/imgs/tvs/563.jpg" tvg-id="Kompas.TV.id",KOMPAS TV
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4uAVfVDX-mMsARfpXkESaC0/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="RTV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__5KekXvtVqsPZknC4JAgkt.png",RTV
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4kCuhJuKZxcEy8oP1E19KVo/m3u8
@@ -6622,7 +6622,7 @@ https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4k51-1jnKKupKsjsfRa00AHL3RFk_oaur
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4k51-1jnKKupKsjsfRa00AFhKktgdBKGq2HsxXC1izjy/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="MAX SPORT 4" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_g7h8z00er4.png" tvg-id="MAX.Sport.4.bg",MAX SPORT 4
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4k51-1jnKKupKsjsfRa00AFLuhR4ra0FPuR1EB3P1RTe/m3u8
-#EXTINF:-1 group-title="IPTVforPC" tvg-name="RO | PRIMA SPORT 1" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_sxr2yhqama.png" tvg-id="Prima.Sport.1.ro",RO | PRIMA SPORT 1
+#EXTINF:-1 group-title="IPTVforPC" tvg-name="RO | PRIMA SPORT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/35/Prima_sport.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" tvg-id="Prima.Sport.1.ro",RO | PRIMA SPORT 1
 http://91.235.165.117:8001/play/a07x/index.m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="RO | PRIMA SPORT 2" tvg-logo="https://spmid.net:443/images/9LNR0H6_GG9BUUBvOwlvJP4czoeNbFjY8C48gLDY-evjBHMiO3vwl3MYmSg1O3OR-7lPw7fcDPeYsRZL4Egr9EM83fyisIbCHkpXnGhVDAI.png" tvg-id="Prima.Sport.2.ro",RO | PRIMA SPORT 2
 http://91.235.165.117:8001/play/a07y/index.m3u8
@@ -6658,9 +6658,9 @@ https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4rL37QmI9QG-A1HW1sXJEb1Z6hIk50kTu
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4nb6VDoUFLXwl0Uc4qbRXzIErp7NuNDAcsAHUeVtd-Qv/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="BR | SPORTV 1" tvg-logo="https://spmid.net:443/images/9LNR0H6_GG9BUUBvOwlvJP4czoeNbFjY8C48gLDY-eulUR1GkYczR0MAQG7qeGRosSqV3Ww7UhkDbGiZw3QCMnHh7PY86TkA5PTROrIfT5Y.png",BR | SPORTV 1
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4thDKzNADKp0VtclmIA6bGlVNvJ2Nu-WLp1IVA4KIdf6/m3u8
-#EXTINF:-1 group-title="IPTVforPC" tvg-name="BR | SPORTV 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_k6qap3hhmj.png" tvg-id="SporTV.2.br",BR | SPORTV 2
+#EXTINF:-1 group-title="IPTVforPC" tvg-name="BR | SPORTV 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/Logotipo_do_SporTV_2_%282021%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" tvg-id="SporTV.2.br",BR | SPORTV 2
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4thDKzNADKp0VtclmIA6bGk80QmhGyDnx212OkggNSnA/m3u8
-#EXTINF:-1 group-title="IPTVforPC" tvg-name="BR | SPORTV 3" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_mp6bkpjnmg.png" tvg-id="SporTV.3.br",BR | SPORTV 3
+#EXTINF:-1 group-title="IPTVforPC" tvg-name="BR | SPORTV 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/Logotipo_do_SporTV_3_%282021%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" tvg-id="SporTV.3.br",BR | SPORTV 3
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4thDKzNADKp0VtclmIA6bGkYYPPRRT0owkd1v9BpF86M/m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="HUB SPORT 1" tvg-logo="https://spmid.net:443/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEjx-MCJgGz3_3dEDNrTT738KftUM5d8AMazPlG8ppac60NVaL7jx17P0KKlA4Na5pA.png",HUB SPORT 1
 https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4vhZC8Ptdo27c13TItlgMQFGjdHa3WHhmjoj0cwt_jmW/m3u8
@@ -10666,7 +10666,7 @@ http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 group-title="BBC LIFE" tvg-chno="13" tvg-country="GB" tvg-id="ITV3.uk" tvg-name="ITV 3" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_b9g218nayx.png",ITV 3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
-#EXTINF:-1 group-title="BBC LIFE" tvg-chno="18" tvg-country="GB" tvg-id="QVCUK.uk" tvg-name="QVC UK" tvg-logo="https://i.imgur.com/6TWUVrh.png",QVC UK Ⓢ
+#EXTINF:-1 group-title="BBC LIFE" tvg-chno="18" tvg-country="GB" tvg-id="QVCUK.uk" tvg-name="QVC UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/QVC_logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",QVC UK Ⓢ
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8
 #EXTINF:-1 group-title="BBC LIFE" tvg-chno="26" tvg-country="GB" tvg-id="ITV4.uk" tvg-name="ITV 4" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/57/ITV4_logo_%282022%29.svg/500px-ITV4_logo_%282022%29.svg.png",ITV 4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
