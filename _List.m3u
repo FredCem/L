@@ -307,7 +307,7 @@ http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 tvg-id="Bahrain International" tvg-logo="https://livetvcentral.com/imgs/tvs/1083.jpg" group-title="Shqipëria",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="Shqipëria",BBC Four (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/5/58/BBC_Four_HD_Logo.svg/1280px-BBC_Four_HD_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Shqipëria",BBC Four (720p) [Not 24/7]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC News HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="Shqipëria",BBC News HD
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv8/b=827008/a=pa4/b=128000/main.m3u8
@@ -10618,7 +10618,7 @@ http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 https://csm-e-stv-eb.tls1.yospace.com/csm/live/139900483.m3u8
 #EXTINF:-1 group-title="BBC LIFE" tvg-chno="9" tvg-country="GB" tvg-id="ITV2.uk" tvg-name="ITV 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_g9w2y9fma6.png",ITV 2
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
-#EXTINF:-1 group-title="BBC LIFE" tvg-chno="11" tvg-country="GB" tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",BBC Four Ⓖ
+#EXTINF:-1 group-title="BBC LIFE" tvg-chno="11" tvg-country="GB" tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/5/58/BBC_Four_HD_Logo.svg/1280px-BBC_Four_HD_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",BBC Four Ⓖ
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 group-title="BBC LIFE" tvg-chno="13" tvg-country="GB" tvg-id="ITV3.uk" tvg-name="ITV 3" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_b9g218nayx.png",ITV 3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
