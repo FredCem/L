@@ -1,6 +1,6 @@
 #EXTM3U8 x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml"
 #EXTINF:-1 tvg-id="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqipëria",Vizion Plus
-https://tringliveviz.akamaized.net/delta/105/out/u/1220_1.m3u8
+https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="AlbDreams TV (720p)" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlbdreamsTv_logo_6025b12f8d21d_thumb.jpg" group-title="Shqipëria",AlbDreams TV (720p)
 https://t3.tvmak.com/tv/Albdreamstv.m3u8?9DNwYOEG86
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-logo="https://okteve.com/wp-content/uploads/media/1b0a086d8e1dd2ef445f191767613c1c-520x293.jpeg" group-title="Shqipëria",AlbKanale Music TV HD (1080p)
@@ -107,9 +107,9 @@ http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
 #EXTINF:-1 tvg-id="8 La Marina TV (576p)" tvg-logo="https://8lamarinatv.com/wp-content/uploads/2018/05/8lamarinatv.png" group-title="Shqipëria",8 La Marina TV (576p)
 https://streaming005.gestec-video.com/hls/canal24.m3u8
-#EXTINF:-1 tvg-id="8.5 HD" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",8.5 HD
+#EXTINF:-1 tvg-id="8.5 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIDzxj7LToTpQgiW5hJVvAmtfbj5Kz7PRlgbpryWLrq1zu0U15rl0vmYM&s=10" group-title="Shqipëria",8.5 HD
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48862
-#EXTINF:-1 tvg-id="8.5 HD" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",8.5 HD
+#EXTINF:-1 tvg-id="8.5 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIDzxj7LToTpQgiW5hJVvAmtfbj5Kz7PRlgbpryWLrq1zu0U15rl0vmYM&s=10" group-title="Shqipëria",8.5 HD
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48864
 #EXTINF:-1 tvg-id="80s Rewind" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_5raae3mj1p.png" group-title="Shqipëria",80s Rewind
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca525b650be2571e3943c63/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=95&deviceId=5ca525b650be2571e3943c63&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
@@ -117,8 +117,6 @@ http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca525b650be2571e39
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
 #EXTINF:-1 tvg-id="90s Throwback" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Shqipëria",90s Throwback
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4d86f519358a00072b978e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c265961-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=71f86833-3dd6-41ac-a9b8-4a4ec8873306
-#EXTINF:-1 tvg-id="92 News HD (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/92_News_HD_Plus_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" group-title="Shqipëria",92 News HD (720p)
-http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 #EXTINF:-1 tvg-id="9X Jalwa" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png" group-title="Shqipëria",9X Jalwa
 https://amg01281-9xmediapvtltd-9xjalwa-samsungin-goszf.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjalwa-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="9x Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Shqipëria",9x Jhakaas
@@ -131,8 +129,6 @@ http://media-es-am.crackle.com/1/g/x0/8enyk_480p_1mbps.mp4?
 https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8
 #EXTINF:-1 tvg-id="A&E US" tvg-logo="https://res.cloudinary.com/clearlink/image/upload/f_auto,q_auto/w_640,h_400/v1589239956/Dish/images/isolated/~png-logo-exports-for-channel-page-hero/A_E-Default-Black_2x_ak7aek.webp" group-title="Shqipëria",A&E US
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/1108/index.m3u8
-#EXTINF:-1 tvg-id="A12 TV (720p)" tvg-logo="https://i.imgur.com/JgnjgvF.png" group-title="Shqipëria",A12 TV (720p)
-https://video1.getstreamhosting.com:1936/8420/8420/playlist.m3u8
 #EXTINF:-1 tvg-id="A2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_a97g78rymy.png" group-title="Shqipëria",A2
 http://89.187.191.41/A2-HD-TR/video.m3u8
 #EXTINF:-1 tvg-id="ABC News Albania" tvg-logo="https://abcnews.al/wp-content/uploads/2026/12/LOGO-ABC-NEWS-festive-viti-i-ri-1.png" group-title="Shqipëria",ABC News Albania
