@@ -1,22 +1,38 @@
 #EXTM3U8 x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz,
-https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz, 
-https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz, 
+#EXTINF:-1,epg_ripper_AR1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,
+#EXTINF:-1,epg_ripper_AT1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz,
+#EXTINF:-1,epg_ripper_BEIN1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,
+#EXTINF:-1,epg_ripper_CH1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,
+#EXTINF:-1,epg_ripper_CY1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz,
+#EXTINF:-1,epg_ripper_DIRECTVSPORTS1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,
+#EXTINF:-1,epg_ripper_DRAFTKINGS1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz,
+#EXTINF:-1,epg_ripper_ES1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,
+#EXTINF:-1,epg_ripper_GR1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,
+#EXTINF:-1,epg_ripper_IL1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,
+#EXTINF:-1,epg_ripper_JM1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz,
+#EXTINF:-1,epg_ripper_KR1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,
+#EXTINF:-1,epg_ripper_MX1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,
+#EXTINF:-1,epg_ripper_NO1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,
+#EXTINF:-1,epg_ripper_PE1.xml.gz,
+https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,
+#EXTINF:-1,epg_ripper_viva-russia.ru.xml.gz,
 https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz,
+#EXTINF:-1,locomotiontv.xml.gz"
 https://epgshare01.online/epgshare01/locomotiontv.xml.gz"
-
 #EXTINF:-1 tvg-id="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" group-title="Shqipëria",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="AlbDreams TV (720p)" tvg-logo="https://bashk.tv/storage/uploads/images/channel_logos/AlbdreamsTv_logo_6025b12f8d21d_thumb.jpg" group-title="Shqipëria",AlbDreams TV (720p)
@@ -1600,6 +1616,44 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-692111d750fe
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="wedotvMovies.ch@UK" tvg-logo="https://i.imgur.com/GYw6dpI.png" group-title="Movies",wedotv Movies UK (1080p) [Geo-blocked]
 https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="CBC Toronto" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-id="CBCTDT.ca" tvg-chno="1" tvg-country="CA" group-title="Canada",CBC Toronto Ⓖ
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+#EXTINF:-1 tvg-name="CTV Toronto" tvg-logo="https://i.imgur.com/qOutOWN.png" tvg-chno="3" tvg-country="CA" group-title="Canada",CTV Toronto
+http://stream.cammonitorplus.net/1712/index.m3u8
+#EXTINF:-1 tvg-name="CTV 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_nfec5576ds.png" tvg-chno="9" tvg-country="CA" group-title="Canada",CTV 2
+http://stream.cammonitorplus.net/1731/index.m3u8
+#EXTINF:-1 tvg-name="NTV" tvg-logo="https://i.imgur.com/b8W3Aah.png" tvg-chno="12" tvg-country="CA" group-title="Canada",NTV
+http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
+#EXTINF:-1 tvg-name="CHCH" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_c0s8a3fdqp.png" tvg-chno="13" tvg-country="CA" group-title="Canada",CHCH
+http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/222841
+#EXTINF:-1 tvg-name="CBC News" tvg-logo="https://i.imgur.com/1EqQGKS.png" tvg-id="CBCNewsNetwork.ca" tvg-chno="17" tvg-country="CA" group-title="Canada",CBC News
+https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-name="CTV News" tvg-logo="https://i.imgur.com/T3oBeiX.png" tvg-id="CTVNewsChannel.ca" tvg-chno="18" tvg-country="CA" group-title="Canada",CTV News Ⓨ
+https://www.youtube.com/c/CTVNews/live
+#EXTINF:-1 tvg-name="Global News" tvg-logo="https://globalnews.ca/wp-content/themes/shaw-globalnews/_img/logos/globalnews-print.png" tvg-chno="19" tvg-country="CA" group-title="Canada",Global News
+https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
+#EXTINF:-1 tvg-name="Global News Saskatoon" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-id="CFSKDT.ca" tvg-chno="27" tvg-country="CA" group-title="Canada",Global News Saskatoon
+https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8
+#EXTINF:-1 tvg-name="Global News Winnipeg" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-id="CKNDDT.ca" tvg-chno="29" tvg-country="CA" group-title="Canada",Global News Winnipeg
+https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
+#EXTINF:-1 tvg-name="CPAC (EN)" tvg-logo="https://i.imgur.com/AbdFD0S.png" tvg-id="CPACEnglish.ca" tvg-chno="30" tvg-country="CA" group-title="Canada",CPAC (EN)
+https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
+#EXTINF:-1 tvg-name="ICI RDI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png" tvg-id="IciRDI.ca" tvg-chno="1" tvg-country="CA" group-title="Canada",ICI RDI
+https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
+#EXTINF:-1 tvg-name="ICI Télé HD" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_gvk3h1t3h2.png" tvg-chno="2" tvg-country="CA" group-title="Canada",ICI Télé HD Ⓖ
+https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8
+#EXTINF:-1 tvg-name="TVA" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_nezwwa4029.png" tvg-chno="3" tvg-country="CA" group-title="Canada",TVA Ⓖ
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+#EXTINF:-1 tvg-name="Noovo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png" tvg-chno="4" tvg-country="CA" group-title="Canada",Noovo
+https://pe-ak-lp04a-9c9media.akamaized.net/live/NOOVO/p/dash/00000001/f481c583dbd06b6c/manifest.mpd
+#EXTINF:-1 tvg-name="Télé Québec" tvg-logo="https://i.imgur.com/8grBWK9.png" tvg-id="CIVMDT.ca" tvg-chno="5" tvg-country="CA" group-title="Canada",Télé Québec
+https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8
+#EXTINF:-1 tvg-name="Savoir Média" tvg-logo="https://i.imgur.com/pa4wOVY.png" tvg-id="CFTUDT.ca" tvg-chno="6" tvg-country="CA" group-title="Canada",Savoir Média
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1 tvg-name="CPAC (FR)" tvg-logo="https://i.imgur.com/AbdFD0S.png" tvg-id="CPACFrench.ca" tvg-chno="7" tvg-country="CA" group-title="Canada",CPAC (FR)
+https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8
+#EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://i.imgur.com/Z1b2TJD.png" tvg-id="CBFTDT.ca" tvg-chno="3" tvg-country="CA" group-title="Canada",ICI Montreal
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-id="1KZN TV (576p)" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg" group-title="Turkish TV",1KZN TV (576p)
 https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Brat TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi3z4KYkMvkP9oK4GHg6sU_oEtM_bJ0BeiTMVaGGiaala45f-VRM--qHM&s=10" group-title="Turkish TV",Brat TV
@@ -2066,8 +2120,6 @@ https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_47bhpyyvq0.png" group-title="Turkish TV",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="IPTV VOD",Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
-https://archive.org/download/CousinBette1998DVDRipiwanttobelieveinaj/Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
 #EXTINF:-1 tvg-id="TRT AVAZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkish TV",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkish TV",TRT BELGESEL
@@ -2096,6 +2148,8 @@ https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 https://cdn-tytturk.yayin.com.tr/tytturk/index.m3u8
 #EXTINF:-1 tvg-id="ÜLKE TV" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_cfhganxah2.png" group-title="Turkish TV",ÜLKE TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
+#EXTINF:-1 group-title="IPTV VOD",Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
+https://archive.org/download/CousinBette1998DVDRipiwanttobelieveinaj/Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
 #EXTINF:-1 tvg-id="Ballerina HD 2025" tvg-logo="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w780/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg" group-title="IPTV VOD",Ballerina HD 2025
 https://tmstr5.neonhorizonworkshops.com/pl/H4sIAAAAAAAAAw3O3XaCIAAA4Fci_4rd7SykaHImgih3JGwkWNY8J_Lpt.8JPqOHjSm21ljwvbXJALOttUbnBSx2u2IH3tqDci1WYzOFkaXDSmW8KE84C3XGuCtrH3H9go92z1Ihby.RBEKvNFHSlQajl55gqzxdNF7AeYq_g1f3U_IE50Bik5ALFe6Dg6VvDixvcC6Mh_HMFWZXouvxPVcgHDgKx0GGlQZ61yjsBw.fVTAPtppebVylOMW9J5kMtJZoZrIss89k1nZSJUtJtKhKFRfRcL8K9JNLAaXoqLbBnUQ5Vxq4I9sLUAMyN5je2Ej.76433kWDFmqE6yiiaphY1nfHlE2xE9f5S3AA_wDb5KnAQQEAAA--/master.m3u8
 #EXTINF:-1 group-title="IPTV VOD" tvg-id="Rogue One: A Star Wars Story (2016)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjEwMzMxODIzOV5BMl5BanBnXkFtZTgwNzg3OTAzMDI@._V1_FMjpg_UX864_.jpg",Rogue One: A Star Wars Story (2016)
@@ -7352,6 +7406,8 @@ https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3ziFjYryr2sV
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3wP3OKOaTxuVix2UPRSVKCO#.mp4
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="The Last Supper (2025)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjXH0_3W_zcybTUjFj7uYl6OPRFEFAFFJFDCkmtr87-Cro.jpg",The Last Supper (2025)
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3xzbEZh5-UDsqMfRAriXul8#.mp4
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/originals/c9/5a/19/c95a19c2a1c994e554090f58b762da6a.png",Star Wars: Episode VIII - The Last Jedi (2017) (Geo)
+https://bobIPTV VOD.net/hl/Star.Wars.The.Last.Jedi.2017hd_720p.m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="Avatar: Fire and Ash (2025)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjXER_KE5SkkyHZEVhkJnWXSHd3SAbTkiiIJwix2-0ztww.jpg",Avatar: Fire and Ash (2025)
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3yJPtnjbnuc-V0M6oI8ckhW#.mp4
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="Pesugihan Sate Gagak (2025)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjXD5nH7PhdBK9fuLq2dWaf3AyF8uofDSwF3ul7RdBNMEk.jpg",Pesugihan Sate Gagak (2025)
@@ -7390,8 +7446,6 @@ https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3yrkr34WjIqI
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3wBG23Q5IVtBAnBnWaVbvb2#.mp4
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="Mercy (2026)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjX_ks4EaDZfxMegDexMDaM1SdhvLD5hrTEU5PiudQNfZY.jpg",Mercy (2026)
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3w5_zOqRJ4MB14gt89Hqo9z#.mp4
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/originals/c9/5a/19/c95a19c2a1c994e554090f58b762da6a.png",Star Wars: Episode VIII - The Last Jedi (2017) (Geo)
-https://bobIPTV VOD.net/hl/Star.Wars.The.Last.Jedi.2017hd_720p.m3u8
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="People We Meet on Vacation (2026)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjXo_-QY4Laihwkvsvvx2bb2wuEDo7WlucjU-MvEik75j8.jpg",People We Meet on Vacation (2026)
 https://spmid.net:443/play/w3PxX9MymNkPHJjBNLY5ZIOyKk4IY7oGfczql4IOR3xXZJk7LwlYaTlKH7f62Fpj#.mp4
 #EXTINF:-1 group-title="IPTVforPC" tvg-name="Kang Solah from Kang Mak x Nenek Gayung (2025)" tvg-logo="https://spmid.net:443/images/OcLdHtXi2HWymDSr-bsIxLSdDMbwHoS0Jch6sLxYAwMm7kBjlx0KmJ_ccktEqNjXogkYcgr28M-8piPXQFtKVq0pXfUaxSeptQwnet-iC2Y.jpg",Kang Solah from Kang Mak x Nenek Gayung (2025)
