@@ -129,8 +129,6 @@ https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg012
 https://amg01281-9xmediapvtltd-9xjalwa-samsungin-goszf.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjalwa-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="A&E US" tvg-logo="https://res.cloudinary.com/clearlink/image/upload/f_auto,q_auto/w_640,h_400/v1589239956/Dish/images/isolated/~png-logo-exports-for-channel-page-hero/A_E-Default-Black_2x_ak7aek.webp" group-title="Shqipëria",A&E US
 http://f7c59e6e.ottolok.net/iptv/42NFZWZC6CCCXB/1108/index.m3u8
-#EXTINF:-1,8enyk_480p_1mbps.mp4
-http://media-es-am.crackle.com/1/g/x0/8enyk_480p_1mbps.mp4?
 #EXTINF:-1 tvg-id="A2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_a97g78rymy.png" group-title="Shqipëria",A2
 http://89.187.191.41/A2-HD-TR/video.m3u8
 #EXTINF:-1 tvg-id="A VİVA TV" tvg-logo="https://i.imgur.com/0jMM4TQ.png" group-title="Shqipëria",A VİVA TV
@@ -547,8 +545,6 @@ https://cdn1-ercistv.yayin.com.tr/ercistv/amlst:ercistv/chunklist.m3u8
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
 #EXTINF:-1 tvg-id="ES TV" tvg-logo="https://raw.githubusercontent.com/FredCem/L/refs/heads/m/N/A" group-title="Shqipëria",ES TV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-#EXTINF:-1 tvg-id="ESCAPE TV" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Shqipëria",ESCAPE TV
-https://amg00585-amg00585c13-sportstribal-emea-5522.playouts.now.amagi.tv/playlist/amg00585-sportstribaltvfast-escapetv-sportstribalemea/cb7d3e4f7b706f88c8cc696c85f548f6d1523381573add6668ac5e9524c21b5381eef3c3e74dee3b0fbd40a33e40340d0136d41cc07c11dfb923f6056b3b5464e4fca27ad9871202a2bf56742cb7710e19f80a0cc0541362d5ec2d0d8716bc6d4a46bb5e200564cdf522d5122fb99c1ad72672debdaa346a2605468f2e05a7ff03f6e0e05e4dc66cbfb10248854c14b1d30090cb19b887ca5898519272f014cb92f688d70d8481c760b456b33259152379c98134cb9f08e6dfcc6861c4242a11442c8cce90f1402883495763fffac5ad608d7ba4ef0b807422a905c224ee548d6fba1bd58224c1fce1dc282d3ea0d4495e24afebb38ff521418e0cca81d8eb52448ed7254e66f17af9030319b2dfee3aa6933385970fa495483814e1b064babc94d6f8919a6b9d04eeecd5a030604b60252fa77aa5bb74dc0f887f89ef32007d0340aabb74e7a0de7f11436ea7da2dbe720bcbb5e1efcc1e34d874084efa69db5a0936b75e007fed2cf7943960b6280b88304f90325ca571df991cd0e7efd35c57dfbbc44def7feec769b89752f302563a06baf65e372f2a70d6c96926354bf42f9dbb356ab7687a8ed0efbcae66360e2d12564ca0ebe9779f81cd5b6c7ca3761310b8948af47eb04cca1246102bb37e99cc5b37ed02504c58c556b78545b6b19a29e08b31716aa099a2d82c3d344966f21f0a286adcb8b7949c524453754789036842f2521412aaddfeec978461d98f24840c2245338ba04c013e5b7d355ec0d070810aabd33ca98bc659fbea8f394c9173f65247d0838a2cb0c6a9f36223dcea5b106c929300c07026c85e940880c07fd5b51a574f640e188cde1aaf1f8ade9cc6399363f81c5430b92ec9e989d9e16f58e39e5d2073580565187c426c5de894851e43118a9b28e95aeaee2fd9615c21304adbc24d1eb1e1791893226d22c284ce98a6de0c00c00ca12dd101e3c7b4b8ca45aad2321cf6eda6c7cada29f4b5345846af/58/640x360_1403733/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a7/ESPN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Shqipëria",ESPN
 http://62.131.195.211:8086/4.ts
 #EXTINF:-1 tvg-id="ET Live (1080p)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/et-live-us.png" group-title="Shqipëria",ET Live (1080p)
@@ -2052,10 +2048,8 @@ https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT 2" tvg-logo="https://cdn.worldwide-tv.dev/database/logos/ch_47bhpyyvq0.png" group-title="Turkish TV",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1,Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
+#EXTINF:-1 group-title="IPTV VOD",Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
 https://archive.org/download/CousinBette1998DVDRipiwanttobelieveinaj/Cousin%20Bette%20%281998%29%20DVDRip%20%5Biwanttobelieveinaj%5D.mp4
-#EXTINF:-1,cousin-bette-1998-i-movie-poster.jpg" group-title="IPTV VOD",Cousin Bette (1998)
-EXTINF:-1 tvg-logo="https://www.cinemaclock.com/html/images/posters/1000x1500/7/cousin-bette-1998-i-movie-poster.jpg" group-title="IPTV VOD",Cousin Bette (1998)
 #EXTINF:-1 tvg-id="TRT AVAZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkish TV",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT BELGESEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkish TV",TRT BELGESEL
