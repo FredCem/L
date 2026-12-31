@@ -37,7 +37,7 @@ https://albportal.net/albkanalemusic.m3u8
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Alb’swiss TV" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2020/04/Alb%E2%80%99swiss-TV-Live-TV-Online.png?resize=696%2C392&ssl=1" group-title="Shqipëria",Alb’swiss TV
 https://livetv.albswiss.com/Albswiss/live/playlist.m3u8
-#EXTINF:-0 tvg-id="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/News_24_%28Albania%29.svg" group-title="Shqipëria",News 24 HD
+#EXTINF:-0 tvg-id="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/News_24_%28Albania%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Shqipëria",News 24 HD
 https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ALBTVUSA Live" tvg-logo="https://okteve.com/wp-content/uploads/media/54b7de4048750f1ba408aef3278a35f9-196x126.jpeg" group-title="Shqipëria",ALBTVUSA Live
 https://hls-live-stream-gc.cdn01.net/mpegts/232076_1279042/JSOtsoeqfOvURTGA2wmSOw/1798486923/media_mpegts_0.m3u8?channel_id=52515&source=othersites&device_id=9121269113-2a9178ce5b52765eb416889537efad28&lcp=2&client_id=912890335735865075&play_id=1798400523199504
